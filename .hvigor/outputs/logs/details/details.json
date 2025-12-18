@@ -1,0 +1,56 @@
+{
+  "HVIGOR_OHOS_PLUGIN": {
+    "MODULES": [
+      {
+        "MODULE_NAME": "1043bfc77febe75fafec0c4309faccf1",
+        "API_TYPE": "stageMode",
+        "INCREMENTAL_TASKS": {
+          "COMPILE_ARKTS": false
+        }
+      }
+    ],
+    "BUILD_MODE": "debug"
+  },
+  "HVIGOR": {
+    "IS_INCREMENTAL": true,
+    "IS_DAEMON": true,
+    "IS_PARALLEL": true,
+    "IS_HVIGORFILE_TYPE_CHECK": false,
+    "TASK_TIME": {
+      "1043bfc77febe75fafec0c4309faccf1": {
+        "init": 220100,
+        "PreBuild": 136465600,
+        "GenerateMetadata": 3968500,
+        "ConfigureCmake": 269400,
+        "MergeProfile": 3440900,
+        "CreateBuildProfile": 3516300,
+        "PreCheckSyscap": 761200,
+        "GeneratePkgContextInfo": 834900,
+        "ProcessIntegratedHsp": 1261900,
+        "BuildNativeWithCmake": 279900,
+        "MakePackInfo": 4639800,
+        "ProcessProfile": 162379000,
+        "ProcessRouterMap": 5607600,
+        "BuildNativeWithNinja": 2732600,
+        "ProcessResource": 5378500,
+        "GenerateLoaderJson": 13999800,
+        "CompileResource": 204112600,
+        "BuildJS": 4473700,
+        "SyscapTransform": 935610100,
+        "ProcessLibs": 904191900,
+        "DoNativeStrip": 104719700,
+        "CacheNativeLibs": 942151100,
+        "CompileArkTS": 6148139700,
+        "GeneratePkgModuleJson": 2538000,
+        "PackageHap": 850216700,
+        "SignHap": 1076670300,
+        "assembleHap": 286900
+      },
+      "APP": {
+        "init": 151900
+      }
+    },
+    "TOTAL_TIME": 8871767500,
+    "BUILD_ID": "202512161701020120"
+  }
+}

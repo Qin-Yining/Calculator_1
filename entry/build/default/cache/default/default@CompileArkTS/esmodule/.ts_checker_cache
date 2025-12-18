@@ -1,0 +1,3855 @@
+{
+  "runtimeOS": "OpenHarmony",
+  "sdkInfo": "true:12:5.0.0.71:Release",
+  "fileList": {
+    "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts": {
+      "mtimeMs": 1765874642563.9336,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.errorCode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.particleAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.abilityAccessCtrl.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityStage.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ActionExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ApplicationStateChangeCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.appManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.appRecovery.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.autoFillManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcess.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.childProcessManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcessArgs.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcessOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.contextConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.dataUriUtils.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.dialogRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EnvironmentCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.errorManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.insightIntent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentExecutor.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.OpenLinkOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ShareExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.StartOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionContentSession.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.wantConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.wantAgent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.application.uriPermissionManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.defaultAppManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.overlay.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.continuation.continuationManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@system.package.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.privacyManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EmbeddedUIExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupConfig.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupConfigEntry.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupListener.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupTask.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.startupManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.sendableContextManager.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.screenLockFileManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EmbeddableUIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.PhotoEditorExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.application.d.ts"
+      ],
+      "parent": [
+        "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
+        "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\entryformability\\EntryFormAbility.ets"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts": {
+      "mtimeMs": 1765874642566.9595,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.animator.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.AtomicServiceNavigation.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Chip.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.NavPushPathHelper.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ChipGroup.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ComposeListItem.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ComposeTitleBar.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Counter.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Dialog.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.EditableTitleBar.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ExceptionPrompt.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Filter.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FormMenu.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.GridObjectSortComponent.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Popup.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ProgressButton.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SegmentButton.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SelectionMenu.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SelectTitleBar.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SplitLayout.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SubHeader.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SwipeRefresher.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.TabTitleBar.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ToolBar.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.TreeView.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.InterstitialDialogAction.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.componentUtils.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.dragController.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.inspector.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.StateManagement.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.shape.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.curves.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.AtomicServiceWeb.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.display.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.font.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.matrix4.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.measure.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.mediaquery.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.PiPWindow.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.pluginComponent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.prompt.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.promptAction.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.router.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.screenshot.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@system.app.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@system.configuration.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@system.mediaquery.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@system.prompt.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@system.router.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.theme.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FoldSplitContainer.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.uiExtension.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FullScreenLaunchComponent.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.AtomicServiceTabs.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.Prefetcher.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.DownloadFileButton.d.ets"
+      ],
+      "parent": [
+        "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets"
+      ],
+      "error": false
+    },
+    "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\model\\Logger.ts": {
+      "mtimeMs": 1758701888000,
+      "children": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts"
+      ],
+      "parent": [
+        "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets"
+      ],
+      "error": false
+    },
+    "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets": {
+      "mtimeMs": 1758701888000,
+      "children": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\model\\Logger.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.ability.ability.d.ts": {
+      "mtimeMs": 1765874633999.3008,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityOperation.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\connectOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\startAbilityParameter.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.ability.errorCode.d.ts": {
+      "mtimeMs": 1765874634000.4397,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts": {
+      "mtimeMs": 1765874634001.6672,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\startAbilityParameter.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\app\\appVersionInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\connectOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\app\\processInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityOperation.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.ability.particleAbility.d.ts": {
+      "mtimeMs": 1765874634001.6672,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\startAbilityParameter.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\connectOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.abilityAccessCtrl.d.ts": {
+      "mtimeMs": 1765874634003.7258,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\permissions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\security\\PermissionRequestResult.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Ability.d.ts": {
+      "mtimeMs": 1765874634010.702,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts": {
+      "mtimeMs": 1765874634011.6987,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EnvironmentCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityStage.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts": {
+      "mtimeMs": 1765874634011.6987,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityStage.d.ts": {
+      "mtimeMs": 1765874634012.6953,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStageContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ActionExtensionAbility.d.ts": {
+      "mtimeMs": 1765874634012.6953,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ApplicationStateChangeCallback.d.ts": {
+      "mtimeMs": 1765874634013.6924,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.appManager.d.ts": {
+      "mtimeMs": 1765874634024.6555,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ProcessInformation.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ProcessInformation.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.appRecovery.d.ts": {
+      "mtimeMs": 1765874634024.6555,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.autoFillManager.d.ts": {
+      "mtimeMs": 1765874634025.6523,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcess.d.ts": {
+      "mtimeMs": 1765874634014.689,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcessArgs.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.childProcessManager.d.ts": {
+      "mtimeMs": 1765874634025.6523,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcessArgs.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcessOptions.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcessArgs.d.ts": {
+      "mtimeMs": 1765874634014.689,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcess.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.childProcessManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ChildProcessOptions.d.ts": {
+      "mtimeMs": 1765874634015.6853,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.childProcessManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts": {
+      "mtimeMs": 1765874634026.649,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStageContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\BaseContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\FormExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\EventHub.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStartCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\connectOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\VpnExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\EmbeddableUIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.sendableContextManager.d.ets"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts": {
+      "mtimeMs": 1765874634015.6853,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EnvironmentCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStageContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityStage.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.FormExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts": {
+      "mtimeMs": 1765874634015.6853,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.contextConstant.d.ts": {
+      "mtimeMs": 1765874634026.649,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.dataUriUtils.d.ts": {
+      "mtimeMs": 1765874634027.6455,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.dialogRequest.d.ts": {
+      "mtimeMs": 1765874634027.6455,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EnvironmentCallback.d.ts": {
+      "mtimeMs": 1765874634017.679,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.errorManager.d.ts": {
+      "mtimeMs": 1765874634028.6423,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ErrorObserver.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\LoopObserver.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ExtensionAbility.d.ts": {
+      "mtimeMs": 1765874634018.6765,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Ability.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.PhotoEditorExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.insightIntent.d.ts": {
+      "mtimeMs": 1765874634028.6423,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentExecutor.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentContext.d.ts": {
+      "mtimeMs": 1765874634018.6765,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentExecutor.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentExecutor.d.ts": {
+      "mtimeMs": 1765874634018.6765,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.insightIntent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionContentSession.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.OpenLinkOptions.d.ts": {
+      "mtimeMs": 1765874634019.672,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ShareExtensionAbility.d.ts": {
+      "mtimeMs": 1765874634020.6692,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.StartOptions.d.ts": {
+      "mtimeMs": 1765874634020.6692,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.contextConstant.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts": {
+      "mtimeMs": 1765874634021.6655,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.rpc.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EmbeddableUIAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts": {
+      "mtimeMs": 1765874634021.6655,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionContentSession.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ActionExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ShareExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EmbeddedUIExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionContentSession.d.ts": {
+      "mtimeMs": 1765874634022.6626,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStartCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.uiExtension.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentExecutor.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.PhotoEditorExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts": {
+      "mtimeMs": 1765874634023.659,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\startAbilityParameter.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.dialogRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.particleAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.wantAgent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\wantAgent\\wantAgentInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.wantAgent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\wantAgent\\triggerInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityStage.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.appRecovery.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.PhotoEditorExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FormMenu.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.pluginComponent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.FormExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formInfo.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\embedded_component.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.wantConstant.d.ts": {
+      "mtimeMs": 1765874634030.6355,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.wantAgent.d.ts": {
+      "mtimeMs": 1765874634029.639,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\wantAgent\\wantAgentInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\wantAgent\\triggerInfo.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\wantAgent\\wantAgentInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.application.uriPermissionManager.d.ts": {
+      "mtimeMs": 1765874634040.962,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts": {
+      "mtimeMs": 1765874634087.847,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ElementName.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\BundleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\Skill.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\BundleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ProcessInformation.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts": {
+      "mtimeMs": 1765874634088.8738,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\abilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\bundleInfo.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\abilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.bundle.defaultAppManager.d.ts": {
+      "mtimeMs": 1765874634088.8738,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.bundle.overlay.d.ts": {
+      "mtimeMs": 1765874634089.879,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\OverlayModuleInfo.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.continuation.continuationManager.d.ts": {
+      "mtimeMs": 1765874634094.9648,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\continuation\\continuationResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\continuation\\continuationExtraParams.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\continuation\\continuationExtraParams.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@system.package.d.ts": {
+      "mtimeMs": 1765874634246.152,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.privacyManager.d.ts": {
+      "mtimeMs": 1765874634192.3389,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\permissions.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EmbeddedUIExtensionAbility.d.ts": {
+      "mtimeMs": 1765874634017.679,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupConfig.d.ts": {
+      "mtimeMs": 1765874634030.6355,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupListener.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupConfigEntry.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.startupManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupConfigEntry.d.ts": {
+      "mtimeMs": 1765874634031.799,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupConfig.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupListener.d.ts": {
+      "mtimeMs": 1765874634031.799,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupConfig.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupTask.d.ets": {
+      "mtimeMs": 1765874634032.8271,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStageContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.startupManager.d.ts": {
+      "mtimeMs": 1765874634032.8271,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupConfig.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.sendableContextManager.d.ets": {
+      "mtimeMs": 1765874634029.639,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\SendableContext.d.ets"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.ability.screenLockFileManager.d.ts": {
+      "mtimeMs": 1765874634002.702,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts": {
+      "mtimeMs": 1765874634013.6924,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FullScreenLaunchComponent.d.ets"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EmbeddableUIAbility.d.ts": {
+      "mtimeMs": 1765874634016.6824,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\EmbeddableUIAbilityContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.PhotoEditorExtensionAbility.d.ts": {
+      "mtimeMs": 1765874634019.672,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionContentSession.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.application.d.ts": {
+      "mtimeMs": 1765874634025.6523,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts": {
+      "mtimeMs": 1765874634251.2073,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\data\\rdb\\resultSet.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityOperation.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.dataAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.rdb.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.particleAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityOperation.d.ts": {
+      "mtimeMs": 1765874634251.2073,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.dataAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.rdb.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityResult.d.ts": {
+      "mtimeMs": 1765874634251.2073,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts": {
+      "mtimeMs": 1765874634250.2,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStartCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionContentSession.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\ability\\connectOptions.d.ts": {
+      "mtimeMs": 1765874634250.2,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ElementName.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.rpc.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.particleAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\ability\\startAbilityParameter.d.ts": {
+      "mtimeMs": 1765874634252.4458,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.ability.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.particleAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts": {
+      "mtimeMs": 1765874634076.684,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.resourceManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.rpc.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.mediaquery.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.appManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.promptAction.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.router.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.dragController.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimodalInput.pointer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.rdb.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.particleAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notification.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.wantAgent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.wantAgent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.abilityAccessCtrl.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionContentSession.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.uiExtension.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.childProcessManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.errorManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.defaultAppManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.overlay.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.continuation.continuationManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupListener.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.AtomicServiceNavigation.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FormMenu.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.AtomicServiceWeb.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.display.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.PiPWindow.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.pluginComponent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.prompt.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FoldSplitContainer.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FullScreenLaunchComponent.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.faultLogger.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.hiviewdfx.hiAppEvent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formProvider.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\embedded_component.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\nav_destination.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\navigation.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\pattern_lock.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.web.webview.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.security.cert.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.security.cryptoFramework.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.print.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\data\\rdb\\resultSet.d.ts": {
+      "mtimeMs": 1765874634334.9343,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.rdb.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.data.dataAbility.d.ts": {
+      "mtimeMs": 1765874634098.0762,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.rdb.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityOperation.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.data.rdb.d.ts": {
+      "mtimeMs": 1765874634103.4233,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\data\\rdb\\resultSet.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\BaseContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\dataAbilityOperation.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.dataAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\app\\appVersionInfo.d.ts": {
+      "mtimeMs": 1765874634254.584,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\app\\context.d.ts": {
+      "mtimeMs": 1765874634254.584,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\app\\processInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\elementName.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\BaseContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\hapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\app\\appVersionInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\abilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\app\\processInfo.d.ts": {
+      "mtimeMs": 1765874634254.584,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts": {
+      "mtimeMs": 1765874634238.0066,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\BaseContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.uiExtension.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.InsightIntentExecutor.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FoldSplitContainer.d.ets",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\folder_stack.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\navigation.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundle\\applicationInfo.d.ts": {
+      "mtimeMs": 1765874634324.6545,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundle\\moduleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\customizeData.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\abilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\bundleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundle\\elementName.d.ts": {
+      "mtimeMs": 1765874634325.6587,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\BaseContext.d.ts": {
+      "mtimeMs": 1765874634259.6477,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.rdb.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.PiPWindow.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundle\\hapModuleInfo.d.ts": {
+      "mtimeMs": 1765874634325.6587,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundle\\abilityInfo.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\bundleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundle\\abilityInfo.d.ts": {
+      "mtimeMs": 1765874634323.6506,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\customizeData.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\app\\context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\hapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\bundleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundle\\moduleInfo.d.ts": {
+      "mtimeMs": 1765874634326.6638,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\bundle\\applicationInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundle\\customizeData.d.ts": {
+      "mtimeMs": 1765874634324.6545,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\abilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts": {
+      "mtimeMs": 1765874634170.2568,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.colorSpaceManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.resourceManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.rpc.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimodalInput.pointer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.screenshot.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundle\\bundleInfo.d.ts": {
+      "mtimeMs": 1765874634324.6545,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundle\\abilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundle\\hapModuleInfo.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.graphics.colorSpaceManager.d.ts": {
+      "mtimeMs": 1765874634135.2126,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.display.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.resourceManager.d.ts": {
+      "mtimeMs": 1765874634197.386,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\global\\rawFileDescriptor.d.ts",
+        "D:\\deveco\\12\\ets\\api\\global\\resource.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.rpc.d.ts": {
+      "mtimeMs": 1765874634201.4294,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\connectOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\global\\rawFileDescriptor.d.ts": {
+      "mtimeMs": 1765874634341.0015,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.resourceManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\global\\resource.d.ts": {
+      "mtimeMs": 1765874634341.0015,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.resourceManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\units.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts": {
+      "mtimeMs": 1765874634070.6265,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.resourceManager.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundleManager\\ElementName.d.ts": {
+      "mtimeMs": 1765874634328.6855,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\ability\\connectOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts": {
+      "mtimeMs": 1765874634042.9968,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.font.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.mediaquery.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.inspector.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.promptAction.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.router.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.componentUtils.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.animator.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.measure.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.dragController.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimodalInput.pointer.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NodeController.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\XComponentNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.autoFillManager.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.InterstitialDialogAction.d.ets",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.font.d.ts": {
+      "mtimeMs": 1765874634132.1787,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.mediaquery.d.ts": {
+      "mtimeMs": 1765874634161.693,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.inspector.d.ts": {
+      "mtimeMs": 1765874634070.6265,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.observer.d.ts": {
+      "mtimeMs": 1765874634072.6414,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.promptAction.d.ts": {
+      "mtimeMs": 1765874634193.3518,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.router.d.ts": {
+      "mtimeMs": 1765874634200.413,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.componentUtils.d.ts": {
+      "mtimeMs": 1765874634069.607,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts": {
+      "mtimeMs": 1765874634071.631,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NodeController.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RenderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\XComponentNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Content.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NodeContent.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\content_slot.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\node_container.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.animator.d.ts": {
+      "mtimeMs": 1765874634009.7056,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.measure.d.ts": {
+      "mtimeMs": 1765874634161.693,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts": {
+      "mtimeMs": 1765874634068.5842,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.dragController.d.ts": {
+      "mtimeMs": 1765874634069.607,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.multimodalInput.pointer.d.ts": {
+      "mtimeMs": 1765874634179.0613,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts": {
+      "mtimeMs": 1765874634264.7068,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\connectOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.StartOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.OpenLinkOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.dialogRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStartCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\EmbeddableUIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.appRecovery.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundleManager\\AbilityInfo.d.ts": {
+      "mtimeMs": 1765874634327.671,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\Skill.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts": {
+      "mtimeMs": 1765874634329.6958,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\BundleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStageContext.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts": {
+      "mtimeMs": 1765874634259.6477,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.resourceManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\BaseContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\EventHub.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.contextConstant.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\AbilityStageContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.abilityAccessCtrl.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.application.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.print.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\AbilityStartCallback.d.ts": {
+      "mtimeMs": 1765874634257.62,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionContentSession.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundleManager\\ApplicationInfo.d.ts": {
+      "mtimeMs": 1765874634327.671,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "D:\\deveco\\12\\ets\\api\\global\\resource.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\BundleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundleManager\\Metadata.d.ts": {
+      "mtimeMs": 1765874634329.6958,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundleManager\\Skill.d.ts": {
+      "mtimeMs": 1765874634330.8333,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundleManager\\BundleInfo.d.ts": {
+      "mtimeMs": 1765874634328.6855,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts": {
+      "mtimeMs": 1765874634328.6855,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\Skill.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\EventHub.d.ts": {
+      "mtimeMs": 1765874634261.6729,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts": {
+      "mtimeMs": 1765874634258.6277,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EnvironmentCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ApplicationStateChangeCallback.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ProcessInformation.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\ProcessInformation.d.ts": {
+      "mtimeMs": 1765874634263.6948,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.appManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\application\\ApplicationContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.appManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\BuilderNode.d.ts": {
+      "mtimeMs": 1765874634269.8699,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\XComponentNode.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\NodeController.d.ts": {
+      "mtimeMs": 1765874634307.2034,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.PiPWindow.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts": {
+      "mtimeMs": 1765874634275.979,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RenderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ComponentContent.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NodeController.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\XComponentNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NodeContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.PiPWindow.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts": {
+      "mtimeMs": 1765874634282.0752,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.common2D.d.ts",
+        "D:\\deveco\\12\\ets\\api\\global\\resource.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RenderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NodeController.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\particle.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\units.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\RenderNode.d.ts": {
+      "mtimeMs": 1765874634312.2847,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\XComponentNode.d.ts": {
+      "mtimeMs": 1765874634323.6506,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\Content.d.ts": {
+      "mtimeMs": 1765874634273.9495,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NodeContent.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ComponentContent.d.ts": {
+      "mtimeMs": 1765874634272.9111,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Content.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\NodeContent.d.ts": {
+      "mtimeMs": 1765874634306.067,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\arkui\\Content.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.graphics.drawing.d.ts": {
+      "mtimeMs": 1765874634138.5654,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.common2D.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\canvas.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.text.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.graphics.common2D.d.ts": {
+      "mtimeMs": 1765874634136.2095,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.text.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts": {
+      "mtimeMs": 1765874634107.4832,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.dragController.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts": {
+      "mtimeMs": 1765874634265.7178,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\connectOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.StartOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.OpenLinkOptions.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\AbilityStageContext.d.ts": {
+      "mtimeMs": 1765874634256.6152,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AbilityStage.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.appstartup.StartupTask.d.ets"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts": {
+      "mtimeMs": 1765874634261.6729,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\FormExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\VpnExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\FormExtensionContext.d.ts": {
+      "mtimeMs": 1765874634262.6838,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.FormExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\VpnExtensionContext.d.ts": {
+      "mtimeMs": 1765874634265.7178,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\EmbeddableUIAbilityContext.d.ts": {
+      "mtimeMs": 1765874634260.6606,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.EmbeddableUIAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts": {
+      "mtimeMs": 1765874634262.6838,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\ExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\ability\\abilityResult.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.PhotoEditorExtensionAbility.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts": {
+      "mtimeMs": 1765874634347.0386,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.notification.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.wantAgent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationActionButton.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationTemplate.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationFlags.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.ability.particleAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notification.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.notification.d.ts": {
+      "mtimeMs": 1765874634188.191,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationSlot.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationSlot.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts": {
+      "mtimeMs": 1765874634189.1982,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\NotificationCommonDef.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationActionButton.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationSlot.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationTemplate.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationUserInput.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\UIAbilityContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationSlot.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.wantAgent.d.ts": {
+      "mtimeMs": 1765874634231.8584,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\wantAgent\\wantAgentInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\wantAgent\\triggerInfo.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationActionButton.d.ts",
+        "D:\\deveco\\12\\ets\\api\\wantAgent\\wantAgentInfo.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\notification\\notificationContent.d.ts": {
+      "mtimeMs": 1765874634346.043,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.notification.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\global\\resource.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\notification\\notificationActionButton.d.ts": {
+      "mtimeMs": 1765874634346.043,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationUserInput.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.wantAgent.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\notification\\notificationTemplate.d.ts": {
+      "mtimeMs": 1765874634348.0347,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\notification\\notificationFlags.d.ts": {
+      "mtimeMs": 1765874634346.043,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationRequest.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\notification\\notificationSlot.d.ts": {
+      "mtimeMs": 1765874634347.0386,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.notification.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.notification.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\notification\\NotificationCommonDef.d.ts": {
+      "mtimeMs": 1765874634345.0457,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\notification\\notificationUserInput.d.ts": {
+      "mtimeMs": 1765874634348.0347,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.notificationManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\notification\\notificationActionButton.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\wantAgent\\wantAgentInfo.d.ts": {
+      "mtimeMs": 1765874634352.0212,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.wantAgent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.wantAgent.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.wantAgent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.wantAgent.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\wantAgent\\triggerInfo.d.ts": {
+      "mtimeMs": 1765874634351.0244,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.wantAgent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.wantAgent.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\permissions.d.ts": {
+      "mtimeMs": 1765874634349.031,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.abilityAccessCtrl.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.privacyManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\security\\PermissionRequestResult.d.ts": {
+      "mtimeMs": 1765874634350.0276,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.abilityAccessCtrl.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.uiExtension.d.ts": {
+      "mtimeMs": 1765874634073.651,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.UIExtensionContentSession.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\ErrorObserver.d.ts": {
+      "mtimeMs": 1765874634260.6606,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.errorManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\LoopObserver.d.ts": {
+      "mtimeMs": 1765874634262.6838,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.errorManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\bundleManager\\OverlayModuleInfo.d.ts": {
+      "mtimeMs": 1765874634330.8333,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.bundle.overlay.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\continuation\\continuationResult.d.ts": {
+      "mtimeMs": 1765874634333.9202,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.continuation.continuationManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\continuation\\continuationExtraParams.d.ts": {
+      "mtimeMs": 1765874634333.9202,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.continuation.continuationManager.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.continuation.continuationManager.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\application\\SendableContext.d.ets": {
+      "mtimeMs": 1765874634264.7068,
+      "children": [
+        "D:\\deveco\\12\\ets\\arkts\\@arkts.lang.d.ets"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.sendableContextManager.d.ets"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\arkts\\@arkts.lang.d.ets": {
+      "mtimeMs": 1765874634353.3628,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\application\\SendableContext.d.ets"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.AtomicServiceNavigation.d.ets": {
+      "mtimeMs": 1765874634073.651,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Chip.d.ets": {
+      "mtimeMs": 1765874634042.9968,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ChipGroup.d.ets"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.NavPushPathHelper.d.ets": {
+      "mtimeMs": 1765874634075.674,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ChipGroup.d.ets": {
+      "mtimeMs": 1765874634044.0083,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Chip.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ComposeListItem.d.ets": {
+      "mtimeMs": 1765874634044.0083,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ComposeTitleBar.d.ets": {
+      "mtimeMs": 1765874634045.0176,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Counter.d.ets": {
+      "mtimeMs": 1765874634046.0237,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Dialog.d.ets": {
+      "mtimeMs": 1765874634046.0237,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.theme.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.EditableTitleBar.d.ets": {
+      "mtimeMs": 1765874634048.2837,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ExceptionPrompt.d.ets": {
+      "mtimeMs": 1765874634049.2803,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Filter.d.ets": {
+      "mtimeMs": 1765874634050.2773,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FormMenu.d.ets": {
+      "mtimeMs": 1765874634052.5288,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formBindingData.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.GridObjectSortComponent.d.ets": {
+      "mtimeMs": 1765874634054.5815,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Popup.d.ets": {
+      "mtimeMs": 1765874634055.5808,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ProgressButton.d.ets": {
+      "mtimeMs": 1765874634057.605,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SegmentButton.d.ets": {
+      "mtimeMs": 1765874634063.3025,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SelectionMenu.d.ets": {
+      "mtimeMs": 1765874634065.2954,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SelectTitleBar.d.ets": {
+      "mtimeMs": 1765874634064.2988,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SplitLayout.d.ets": {
+      "mtimeMs": 1765874634065.2954,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SubHeader.d.ets": {
+      "mtimeMs": 1765874634066.292,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SwipeRefresher.d.ets": {
+      "mtimeMs": 1765874634067.5476,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.TabTitleBar.d.ets": {
+      "mtimeMs": 1765874634067.5476,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ToolBar.d.ets": {
+      "mtimeMs": 1765874634068.5842,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.TreeView.d.ets": {
+      "mtimeMs": 1765874634068.5842,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.InterstitialDialogAction.d.ets": {
+      "mtimeMs": 1765874634075.674,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.StateManagement.d.ts": {
+      "mtimeMs": 1765874634041.9858,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.shape.d.ts": {
+      "mtimeMs": 1765874634072.6414,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.curves.d.ts": {
+      "mtimeMs": 1765874634095.9785,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.AtomicServiceWeb.d.ets": {
+      "mtimeMs": 1765874634074.662,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.display.d.ts": {
+      "mtimeMs": 1765874634109.5076,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.colorSpaceManager.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.hdrCapability.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FoldSplitContainer.d.ets"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.matrix4.d.ts": {
+      "mtimeMs": 1765874634160.6772,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.PiPWindow.d.ts": {
+      "mtimeMs": 1765874633987.2437,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\BaseContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NodeController.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\FrameNode.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.pluginComponent.d.ts": {
+      "mtimeMs": 1765874634190.212,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.prompt.d.ts": {
+      "mtimeMs": 1765874634193.3518,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.screenshot.d.ts": {
+      "mtimeMs": 1765874634202.444,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@system.app.d.ts": {
+      "mtimeMs": 1765874634241.0664,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@system.configuration.d.ts": {
+      "mtimeMs": 1765874634243.0881,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@system.mediaquery.d.ts": {
+      "mtimeMs": 1765874634245.1382,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@system.prompt.d.ts": {
+      "mtimeMs": 1765874634247.163,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@system.router.d.ts": {
+      "mtimeMs": 1765874634248.1746,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.theme.d.ts": {
+      "mtimeMs": 1765874634073.651,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Dialog.d.ets",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\with_theme.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FoldSplitContainer.d.ets": {
+      "mtimeMs": 1765874634051.0596,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.display.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FullScreenLaunchComponent.d.ets": {
+      "mtimeMs": 1765874634053.5283,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.atomicservice.AtomicServiceTabs.d.ets": {
+      "mtimeMs": 1765874634074.662,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts": {
+      "mtimeMs": 1765874634071.631,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\arkui\\CommonModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\AlphabetIndexerModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\BlankModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ButtonModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\CalendarPickerModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\CheckboxModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\CheckboxGroupModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ColumnModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ColumnSplitModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\CounterModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\DataPanelModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\DatePickerModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\DividerModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\GaugeModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\GridModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\GridColModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\GridItemModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\GridRowModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\HyperlinkModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ImageAnimatorModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ImageModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\SymbolGlyphModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ImageSpanModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\LineModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ListModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ListItemModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ListItemGroupModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\LoadingProgressModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\MarqueeModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\MenuModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\MenuItemModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NavDestinationModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NavigationModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NavigatorModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\NavRouterModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\PanelModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\PathModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\PatternLockModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\PolygonModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\PolylineModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ProgressModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\QRCodeModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RadioModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RatingModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RectModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RefreshModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RichEditorModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RowModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\RowSplitModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ScrollModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\SearchModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\SelectModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ShapeModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\SideBarContainerModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\SliderModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\SpanModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\StackModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\StepperItemModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\SwiperModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\TabsModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\TextAreaModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\TextModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\TextClockModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\TextInputModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\TextPickerModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\TextTimerModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\TimePickerModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ToggleModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\VideoModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\WaterFlowModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\AttributeUpdater.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ContainerSpanModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\SymbolSpanModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ParticleModifier.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.Chip.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.ChipGroup.d.ets",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.SubHeader.d.ets"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.Prefetcher.d.ts": {
+      "mtimeMs": 1765874634041.9858,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.DownloadFileButton.d.ets": {
+      "mtimeMs": 1765874634047.2869,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.ArkUI.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\CommonModifier.d.ts": {
+      "mtimeMs": 1765874634272.9111,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\AlphabetIndexerModifier.d.ts": {
+      "mtimeMs": 1765874634267.7427,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\BlankModifier.d.ts": {
+      "mtimeMs": 1765874634268.8496,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ButtonModifier.d.ts": {
+      "mtimeMs": 1765874634269.8699,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\CalendarPickerModifier.d.ts": {
+      "mtimeMs": 1765874634270.8862,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\CheckboxModifier.d.ts": {
+      "mtimeMs": 1765874634271.8994,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\CheckboxGroupModifier.d.ts": {
+      "mtimeMs": 1765874634270.8862,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ColumnModifier.d.ts": {
+      "mtimeMs": 1765874634271.8994,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ColumnSplitModifier.d.ts": {
+      "mtimeMs": 1765874634272.9111,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\CounterModifier.d.ts": {
+      "mtimeMs": 1765874634274.965,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\DataPanelModifier.d.ts": {
+      "mtimeMs": 1765874634274.965,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\DatePickerModifier.d.ts": {
+      "mtimeMs": 1765874634274.965,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\DividerModifier.d.ts": {
+      "mtimeMs": 1765874634275.979,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\GaugeModifier.d.ts": {
+      "mtimeMs": 1765874634277.0088,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\GridModifier.d.ts": {
+      "mtimeMs": 1765874634285.339,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\GridColModifier.d.ts": {
+      "mtimeMs": 1765874634283.0862,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\GridItemModifier.d.ts": {
+      "mtimeMs": 1765874634284.229,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\GridRowModifier.d.ts": {
+      "mtimeMs": 1765874634286.3384,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\HyperlinkModifier.d.ts": {
+      "mtimeMs": 1765874634286.3384,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ImageAnimatorModifier.d.ts": {
+      "mtimeMs": 1765874634287.3345,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ImageModifier.d.ts": {
+      "mtimeMs": 1765874634288.3318,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\SymbolGlyphModifier.d.ts": {
+      "mtimeMs": 1765874634318.6257,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts",
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ImageSpanModifier.d.ts": {
+      "mtimeMs": 1765874634288.3318,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\LineModifier.d.ts": {
+      "mtimeMs": 1765874634289.8215,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ListModifier.d.ts": {
+      "mtimeMs": 1765874634295.4395,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ListItemModifier.d.ts": {
+      "mtimeMs": 1765874634293.6736,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ListItemGroupModifier.d.ts": {
+      "mtimeMs": 1765874634289.8215,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\LoadingProgressModifier.d.ts": {
+      "mtimeMs": 1765874634301.8284,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\MarqueeModifier.d.ts": {
+      "mtimeMs": 1765874634302.83,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\MenuModifier.d.ts": {
+      "mtimeMs": 1765874634303.8267,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\MenuItemModifier.d.ts": {
+      "mtimeMs": 1765874634303.8267,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\NavDestinationModifier.d.ts": {
+      "mtimeMs": 1765874634305.0679,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\NavigationModifier.d.ts": {
+      "mtimeMs": 1765874634305.0679,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\NavigatorModifier.d.ts": {
+      "mtimeMs": 1765874634306.067,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\NavRouterModifier.d.ts": {
+      "mtimeMs": 1765874634305.0679,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\PanelModifier.d.ts": {
+      "mtimeMs": 1765874634307.2034,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\PathModifier.d.ts": {
+      "mtimeMs": 1765874634308.239,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\PatternLockModifier.d.ts": {
+      "mtimeMs": 1765874634308.239,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\PolygonModifier.d.ts": {
+      "mtimeMs": 1765874634309.2478,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\PolylineModifier.d.ts": {
+      "mtimeMs": 1765874634310.2534,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ProgressModifier.d.ts": {
+      "mtimeMs": 1765874634310.2534,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\QRCodeModifier.d.ts": {
+      "mtimeMs": 1765874634310.2534,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\RadioModifier.d.ts": {
+      "mtimeMs": 1765874634311.279,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\RatingModifier.d.ts": {
+      "mtimeMs": 1765874634311.279,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\RectModifier.d.ts": {
+      "mtimeMs": 1765874634311.279,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\RefreshModifier.d.ts": {
+      "mtimeMs": 1765874634312.2847,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\RichEditorModifier.d.ts": {
+      "mtimeMs": 1765874634313.2976,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\RowModifier.d.ts": {
+      "mtimeMs": 1765874634313.2976,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\RowSplitModifier.d.ts": {
+      "mtimeMs": 1765874634313.2976,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ScrollModifier.d.ts": {
+      "mtimeMs": 1765874634314.3015,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\SearchModifier.d.ts": {
+      "mtimeMs": 1765874634314.3015,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\SelectModifier.d.ts": {
+      "mtimeMs": 1765874634315.5977,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ShapeModifier.d.ts": {
+      "mtimeMs": 1765874634315.5977,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\SideBarContainerModifier.d.ts": {
+      "mtimeMs": 1765874634315.5977,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\SliderModifier.d.ts": {
+      "mtimeMs": 1765874634316.6077,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\SpanModifier.d.ts": {
+      "mtimeMs": 1765874634316.6077,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\StackModifier.d.ts": {
+      "mtimeMs": 1765874634316.6077,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\StepperItemModifier.d.ts": {
+      "mtimeMs": 1765874634317.6138,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\SwiperModifier.d.ts": {
+      "mtimeMs": 1765874634317.6138,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\TabsModifier.d.ts": {
+      "mtimeMs": 1765874634318.6257,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\TextAreaModifier.d.ts": {
+      "mtimeMs": 1765874634319.6301,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\TextModifier.d.ts": {
+      "mtimeMs": 1765874634320.6367,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\TextClockModifier.d.ts": {
+      "mtimeMs": 1765874634319.6301,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\TextInputModifier.d.ts": {
+      "mtimeMs": 1765874634320.6367,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\TextPickerModifier.d.ts": {
+      "mtimeMs": 1765874634320.6367,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\TextTimerModifier.d.ts": {
+      "mtimeMs": 1765874634321.6414,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\TimePickerModifier.d.ts": {
+      "mtimeMs": 1765874634321.6414,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ToggleModifier.d.ts": {
+      "mtimeMs": 1765874634321.6414,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\VideoModifier.d.ts": {
+      "mtimeMs": 1765874634322.6455,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\WaterFlowModifier.d.ts": {
+      "mtimeMs": 1765874634322.6455,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\AttributeUpdater.d.ts": {
+      "mtimeMs": 1765874634268.8496,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ContainerSpanModifier.d.ts": {
+      "mtimeMs": 1765874634273.9495,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\SymbolSpanModifier.d.ts": {
+      "mtimeMs": 1765874634318.6257,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\arkui\\ParticleModifier.d.ts": {
+      "mtimeMs": 1765874634307.2034,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.modifier.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formBindingData.d.ts": {
+      "mtimeMs": 1765874634033.8452,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.advanced.FormMenu.d.ets",
+        "D:\\deveco\\12\\ets\\kits\\@kit.FormKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.FormExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formProvider.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.graphics.hdrCapability.d.ts": {
+      "mtimeMs": 1765874634138.5654,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.display.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts": {
+      "mtimeMs": 1765874642577.1775,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.faultLogger.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.hiviewdfx.hiAppEvent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.hichecker.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.hidebug.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.hilog.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.hiTraceChain.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.hiTraceMeter.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.hiviewdfx.jsLeakWatcher.d.ts"
+      ],
+      "parent": [
+        "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\model\\Logger.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.faultLogger.d.ts": {
+      "mtimeMs": 1765874634120.811,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.hiviewdfx.hiAppEvent.d.ts": {
+      "mtimeMs": 1765874634147.723,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.hichecker.d.ts": {
+      "mtimeMs": 1765874634145.7292,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.hidebug.d.ts": {
+      "mtimeMs": 1765874634146.726,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.hilog.d.ts": {
+      "mtimeMs": 1765874634147.723,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.hiTraceChain.d.ts": {
+      "mtimeMs": 1765874634143.736,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.hiTraceMeter.d.ts": {
+      "mtimeMs": 1765874634144.7322,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.hiviewdfx.jsLeakWatcher.d.ts": {
+      "mtimeMs": 1765874634154.047,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.PerformanceAnalysisKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\kits\\@kit.FormKit.d.ts": {
+      "mtimeMs": 1765874642572.1309,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formBindingData.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.FormExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formProvider.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.application.formError.d.ts"
+      ],
+      "parent": [
+        "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\entryformability\\EntryFormAbility.ets"
+      ],
+      "error": false
+    },
+    "D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets\\entryformability\\EntryFormAbility.ets": {
+      "mtimeMs": 1758701888000,
+      "children": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.FormKit.d.ts",
+        "D:\\deveco\\12\\ets\\kits\\@kit.AbilityKit.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.form.FormExtensionAbility.d.ts": {
+      "mtimeMs": 1765874634032.8271,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formBindingData.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formInfo.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\FormExtensionContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Configuration.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.FormKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formInfo.d.ts": {
+      "mtimeMs": 1765874634034.8972,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.FormKit.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.FormExtensionAbility.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formProvider.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formProvider.d.ts": {
+      "mtimeMs": 1765874634034.8972,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formBindingData.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.form.formInfo.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.FormKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.application.formError.d.ts": {
+      "mtimeMs": 1765874634038.8833,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\kits\\@kit.FormKit.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\canvas.d.ts": {
+      "mtimeMs": 1765874636069.9517,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.drawing.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.data.uniformTypeDescriptor.d.ts": {
+      "mtimeMs": 1765874634108.496,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.multimodalInput.intentionCode.d.ts": {
+      "mtimeMs": 1765874634175.9983,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.graphics.uiEffect.d.ts": {
+      "mtimeMs": 1765874634142.7366,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts": {
+      "mtimeMs": 1765874636076.6594,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimodalInput.pointer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.data.uniformTypeDescriptor.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimodalInput.intentionCode.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ImageModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\SymbolGlyphModifier.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.shape.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.shape.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.shape.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.shape.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.uiEffect.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.uiEffect.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.theme.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.graphics.scene.d.ts": {
+      "mtimeMs": 1765874634139.562,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\ScenePostProcessSettings.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneTypes.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneNodes.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\Scene.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\component3d.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\component3d.d.ts": {
+      "mtimeMs": 1765874636078.653,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.scene.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\graphics3d\\ScenePostProcessSettings.d.ts": {
+      "mtimeMs": 1765874634343.0222,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.scene.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneNodes.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneTypes.d.ts": {
+      "mtimeMs": 1765874634344.0347,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.scene.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneNodes.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneResources.d.ts": {
+      "mtimeMs": 1765874634343.0222,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneTypes.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.scene.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneNodes.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\Scene.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneNodes.d.ts": {
+      "mtimeMs": 1765874634343.0222,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneTypes.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\ScenePostProcessSettings.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.scene.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\Scene.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\graphics3d\\Scene.d.ts": {
+      "mtimeMs": 1765874634342.0115,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "D:\\deveco\\12\\ets\\api\\graphics3d\\SceneNodes.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.scene.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\content_slot.d.ts": {
+      "mtimeMs": 1765874636080.7512,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\embedded_component.d.ts": {
+      "mtimeMs": 1765874636085.8694,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\folder_stack.d.ts": {
+      "mtimeMs": 1765874636094.8657,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts": {
+      "mtimeMs": 1765874636101.3542,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.drawing.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\nav_destination.d.ts": {
+      "mtimeMs": 1765874636108.893,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\navigation.d.ts": {
+      "mtimeMs": 1765874636109.9612,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.window.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\node_container.d.ts": {
+      "mtimeMs": 1765874636110.9763,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\particle.d.ts": {
+      "mtimeMs": 1765874636111.9888,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\pattern_lock.d.ts": {
+      "mtimeMs": 1765874636112.999,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.graphics.text.d.ts": {
+      "mtimeMs": 1765874634141.5544,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.common2D.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\text_common.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\text_common.d.ts": {
+      "mtimeMs": 1765874636130.2622,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.text.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.graphics.text.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.intl.d.ts": {
+      "mtimeMs": 1765874634160.6772,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\time_picker.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\time_picker.d.ts": {
+      "mtimeMs": 1765874636132.2834,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.intl.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\with_theme.d.ts": {
+      "mtimeMs": 1765874636135.3435,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.arkui.theme.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\units.d.ts": {
+      "mtimeMs": 1765874636132.2834,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\global\\resource.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts",
+        "D:\\deveco\\12\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.web.webview.d.ts": {
+      "mtimeMs": 1765874634234.8486,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.security.cert.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.print.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.web.netErrorList.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\web.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\build-tools\\ets-loader\\declarations\\web.d.ts": {
+      "mtimeMs": 1765874636135.3435,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.security.cert.d.ts": {
+      "mtimeMs": 1765874634204.482,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\@ohos.security.cryptoFramework.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.print.d.ts": {
+      "mtimeMs": 1765874634191.3198,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts",
+        "D:\\deveco\\12\\ets\\api\\application\\Context.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.web.netErrorList.d.ts": {
+      "mtimeMs": 1765874634232.8552,
+      "children": [],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "D:\\deveco\\12\\ets\\api\\@ohos.security.cryptoFramework.d.ts": {
+      "mtimeMs": 1765874634206.5767,
+      "children": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "D:\\deveco\\12\\ets\\api\\@ohos.security.cert.d.ts"
+      ],
+      "error": false
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/hua'wei/.ohos/config/openharmony/default_calculator-master_9kAHmryfeKTdtfdeIf7aXTv6H67JpIdeNOQnSFhPRxA=.cer",
+          "storePassword": "0000001BF7DD651CC3DEA6F9B41E0975C10DBE608B20FE8A6462840658C305AEB7BCEDA15A76A539F1B2D8",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B1A28C689F0FF42973670D304AA618F1FEAE248C66146B0EF923DC43F3765495AFFC45D32ED158C",
+          "profile": "C:/Users/hua'wei/.ohos/config/openharmony/default_calculator-master_9kAHmryfeKTdtfdeIf7aXTv6H67JpIdeNOQnSFhPRxA=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/hua'wei/.ohos/config/openharmony/default_calculator-master_9kAHmryfeKTdtfdeIf7aXTv6H67JpIdeNOQnSFhPRxA=.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        "compatibleSdkVersion": 12,
+        "runtimeOS": "OpenHarmony"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

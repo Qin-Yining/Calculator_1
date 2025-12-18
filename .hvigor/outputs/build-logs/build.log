@@ -1,0 +1,1121 @@
+[2025-12-16T16:57:00.856] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-12-16T16:57:01.338] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: false,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' }
+}
+[2025-12-16T16:57:01.360] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T16:57:03.108] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-12-16T16:57:03.113] [DEBUG] debug-file - Product 'default' using build option: {
+  "debuggable": true
+} in this build.
+[2025-12-16T16:57:03.134] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2025-12-16T16:57:03.128] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2025-12-16T16:57:02.947] [DEBUG] debug-file - hvigorfile, require result:  { appTasks: [Getter] }
+[2025-12-16T16:57:03.145] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-12-16T16:57:03.171] [DEBUG] debug-file - Sdk init in 49 ms 
+[2025-12-16T16:57:03.206] [DEBUG] debug-file - Project task initialization takes 32 ms 
+[2025-12-16T16:57:03.217] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T16:57:03.239] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-12-16T16:57:03.251] [DEBUG] debug-file - project has submodules:entry
+[2025-12-16T16:57:03.247] [DEBUG] debug-file - Module entry task initialization takes 4 ms 
+[2025-12-16T16:57:00.858] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '5.0.0', dependencies: {} }
+[2025-12-16T16:57:03.272] [DEBUG] debug-file - hvigor start cli arguments:{
+  prop: [ 'product=default' ],
+  sync: true,
+  parallel: true,
+  incremental: true,
+  daemon: false,
+  _: [],
+  analyze: 'normal'
+}
+[2025-12-16T16:57:03.295] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2025-12-16T16:57:01.339] [DEBUG] debug-file - Since current hvigor version 5.13.2 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2025-12-16T16:57:03.108] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-12-16T16:57:03.115] [DEBUG] debug-file - not found resModel json file in : D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\ohosTest\module.json5
+[2025-12-16T16:57:02.948] [DEBUG] debug-file - hvigorfile, binding system plugins { appTasks: [Getter] }
+[2025-12-16T16:57:03.206] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T16:57:03.223] [DEBUG] debug-file - hvigorfile, require result:  { hapTasks: [Getter] }
+[2025-12-16T16:57:03.240] [DEBUG] debug-file - Target 'default' config: {}
+[2025-12-16T16:57:03.252] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-12-16T16:57:03.247] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T16:57:00.859] [DEBUG] debug-file - env: daemon=false
+[2025-12-16T16:57:03.273] [WARN] debug-file - BUILD FAILED in 1 s 957 ms 
+[2025-12-16T16:57:03.297] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2025-12-16T16:57:01.340] [DEBUG] debug-file - Cache service initialization finished in 2 ms 
+[2025-12-16T16:57:03.108] [DEBUG] debug-file - Product 'default' build option: {}
+[2025-12-16T16:57:03.122] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2025-12-16T16:57:03.223] [DEBUG] debug-file - hvigorfile, binding system plugins { hapTasks: [Getter] }
+[2025-12-16T16:57:03.240] [DEBUG] debug-file - Target 'ohosTest' config: {}
+[2025-12-16T16:57:03.257] [DEBUG] debug-file - load to the disk finished
+[2025-12-16T16:57:00.860] [DEBUG] debug-file - no-daemon, use the parent process.execArgv --max-old-space-size=8192,--expose-gc
+[2025-12-16T16:57:03.292] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2025-12-16T16:57:03.299] [DEBUG] debug-file - Current worker pool is stopped or closed.
+[2025-12-16T16:57:03.108] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-12-16T16:57:03.240] [DEBUG] debug-file - Module 'entry' target 'default' build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+}
+[2025-12-16T16:57:03.260] [DEBUG] debug-file - Module calculator-master Collected Dependency: 
+[2025-12-16T16:57:03.292] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2025-12-16T16:57:03.299] [DEBUG] debug-file - Clear worker 0.
+[2025-12-16T16:57:03.240] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option: {
+  "debuggable": true
+}
+[2025-12-16T16:57:03.260] [DEBUG] debug-file - Module calculator-master's total dependency: 0
+[2025-12-16T16:57:03.299] [DEBUG] debug-file - Worker 0 has been cleared.
+[2025-12-16T16:57:03.240] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-12-16T16:57:03.260] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2025-12-16T16:57:03.299] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-12-16T16:57:03.240] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+} in this build.
+[2025-12-16T16:57:03.262] [DEBUG] debug-file - ERROR: stacktrace = Error: Unable to find the compatibleSdkVersion 5.0.5(17)
+	 Detail: 
+	 1. Check the compatibleSdkVersion 5.0.5(17) is supported in SDK Manager (which you can find under Tools > SDK Manager).
+	 2. Correct the hvigorVersion to ensure that the current hvigorVersion supports the compatibleSdkVersion 5.0.5(17).
+    at OhosLogger.errorMessageExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:3222)
+    at OhosLogger._printErrorAndExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\log\ohos-logger.js:1:1931)
+    at OneSdkValidator.versionCompatibilityCheck (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\one-sdk-validator.js:1:4598)
+    at OneSdkValidator.apiInspection (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\one-sdk-validator.js:1:1848)
+    at HvigorLifecycleHook.<anonymous> (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:4500)
+    at HvigorLifecycleHook.runFn (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\hook\hvigor-lifecycle-hook.js:1:1696)
+    at configuration (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:2727)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async start (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:2537)
+    at async boot (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:1756)
+[2025-12-16T16:57:03.262] [ERROR] debug-file - Error: Unable to find the compatibleSdkVersion 5.0.5(17)
+	 Detail: 
+	 1. Check the compatibleSdkVersion 5.0.5(17) is supported in SDK Manager (which you can find under Tools > SDK Manager).
+	 2. Correct the hvigorVersion to ensure that the current hvigorVersion supports the compatibleSdkVersion 5.0.5(17).
+    at OhosLogger.errorMessageExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:3222)
+    at OhosLogger._printErrorAndExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\log\ohos-logger.js:1:1931)
+    at OneSdkValidator.versionCompatibilityCheck (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\one-sdk-validator.js:1:4598)
+    at OneSdkValidator.apiInspection (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\one-sdk-validator.js:1:1848)
+    at HvigorLifecycleHook.<anonymous> (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:4500)
+    at HvigorLifecycleHook.runFn (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\hook\hvigor-lifecycle-hook.js:1:1696)
+    at configuration (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:2727)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async start (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:2537)
+    at async boot (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:1756)
+[2025-12-16T16:57:03.299] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-12-16T16:57:03.299] [DEBUG] debug-file - Clear worker 1.
+[2025-12-16T16:57:03.299] [DEBUG] debug-file - Worker 1 has been cleared.
+[2025-12-16T16:57:03.299] [DEBUG] debug-file - Current idle worker size: 0.
+[2025-12-16T16:57:03.299] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-12-16T16:57:03.300] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-12-16T16:57:03.306] [DEBUG] debug-file - worker[0] exits with exit code 0.
+[2025-12-16T16:57:03.306] [DEBUG] debug-file - worker[1] exits with exit code 0.
+[2025-12-16T16:57:03.307] [DEBUG] debug-file - Current worker pool is terminated.
+[2025-12-16T16:57:33.511] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2025-12-16T16:57:33.565] [DEBUG] debug-file - env: daemon=true
+[2025-12-16T16:57:33.514] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '5.0.0', dependencies: {} }
+[2025-12-16T16:57:34.114] [DEBUG] debug-file - hvigor start cli arguments:{
+  prop: [ 'product=default' ],
+  sync: true,
+  parallel: true,
+  incremental: true,
+  daemon: true,
+  _: [ '--analyze=normal' ]
+}
+[2025-12-16T16:57:34.106] [DEBUG] debug-file - java daemon tryConnect failed Error: connect ECONNREFUSED 127.0.0.1:45050
+[2025-12-16T16:57:34.158] [DEBUG] debug-file - java daemon started at port 45050 pid 25692
+[2025-12-16T16:57:34.182] [DEBUG] debug-file - session manager: set active socket. socketId=DoUIJ5BUBUcrxBq4AAAB
+[2025-12-16T16:57:34.844] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T16:57:34.861] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' }
+}
+[2025-12-16T16:57:34.863] [DEBUG] debug-file - Cache service initialization finished in 2 ms 
+[2025-12-16T16:57:34.872] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T16:57:36.353] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2025-12-16T16:57:36.353] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2025-12-16T16:57:36.502] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-12-16T16:57:36.502] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-12-16T16:57:36.502] [DEBUG] debug-file - Product 'default' build option: {}
+[2025-12-16T16:57:36.503] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-12-16T16:57:36.505] [DEBUG] debug-file - Product 'default' using build option: {
+  "debuggable": true
+} in this build.
+[2025-12-16T16:57:36.506] [DEBUG] debug-file - not found resModel json file in : D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\ohosTest\module.json5
+[2025-12-16T16:57:36.512] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2025-12-16T16:57:36.516] [DEBUG] debug-file - Local scan or download HarmonyOS sdk components toolchains,ets,js,native,previewer
+[2025-12-16T16:57:36.520] [DEBUG] debug-file - Local scan or download hmscore sdk components toolchains,ets,native
+[2025-12-16T16:57:36.524] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-12-16T16:57:36.546] [DEBUG] debug-file - Sdk init in 32 ms 
+[2025-12-16T16:57:36.560] [DEBUG] debug-file - Project task initialization takes 13 ms 
+[2025-12-16T16:57:36.560] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T16:57:36.564] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T16:57:36.569] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2025-12-16T16:57:36.569] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2025-12-16T16:57:36.577] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-12-16T16:57:36.578] [DEBUG] debug-file - Target 'default' config: {}
+[2025-12-16T16:57:36.578] [DEBUG] debug-file - Target 'ohosTest' config: {}
+[2025-12-16T16:57:36.578] [DEBUG] debug-file - Module 'entry' target 'default' build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+}
+[2025-12-16T16:57:36.578] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option: {
+  "debuggable": true
+}
+[2025-12-16T16:57:36.578] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-12-16T16:57:36.578] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+} in this build.
+[2025-12-16T16:57:36.583] [DEBUG] debug-file - Module entry task initialization takes 4 ms 
+[2025-12-16T16:57:36.583] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T16:57:36.636] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 52 ms 
+[2025-12-16T16:57:36.637] [DEBUG] debug-file - project has submodules:entry
+[2025-12-16T16:57:36.639] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-12-16T16:57:36.646] [DEBUG] debug-file - load to the disk finished
+[2025-12-16T16:57:36.648] [DEBUG] debug-file - Module calculator-master Collected Dependency: 
+[2025-12-16T16:57:36.648] [DEBUG] debug-file - Module calculator-master's total dependency: 0
+[2025-12-16T16:57:36.649] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2025-12-16T16:57:36.649] [DEBUG] debug-file - ERROR: stacktrace = Error: Unable to find the compatibleSdkVersion 5.0.5(17)
+	 Detail: 
+	 1. Check the compatibleSdkVersion 5.0.5(17) is supported in SDK Manager (which you can find under Tools > SDK Manager).
+	 2. Correct the hvigorVersion to ensure that the current hvigorVersion supports the compatibleSdkVersion 5.0.5(17).
+    at OhosLogger.errorMessageExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:3222)
+    at OhosLogger._printErrorAndExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\log\ohos-logger.js:1:1931)
+    at OneSdkValidator.versionCompatibilityCheck (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\one-sdk-validator.js:1:4598)
+    at OneSdkValidator.apiInspection (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\one-sdk-validator.js:1:1848)
+    at HvigorLifecycleHook.<anonymous> (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:4500)
+    at HvigorLifecycleHook.runFn (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\hook\hvigor-lifecycle-hook.js:1:1696)
+    at configuration (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:2727)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async start (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:2537)
+    at async boot (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:1756)
+[2025-12-16T16:57:36.650] [ERROR] debug-file - Error: Unable to find the compatibleSdkVersion 5.0.5(17)
+	 Detail: 
+	 1. Check the compatibleSdkVersion 5.0.5(17) is supported in SDK Manager (which you can find under Tools > SDK Manager).
+	 2. Correct the hvigorVersion to ensure that the current hvigorVersion supports the compatibleSdkVersion 5.0.5(17).
+    at OhosLogger.errorMessageExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:3222)
+    at OhosLogger._printErrorAndExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\log\ohos-logger.js:1:1931)
+    at OneSdkValidator.versionCompatibilityCheck (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\one-sdk-validator.js:1:4598)
+    at OneSdkValidator.apiInspection (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\utils\one-sdk-validator.js:1:1848)
+    at HvigorLifecycleHook.<anonymous> (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:4500)
+    at HvigorLifecycleHook.runFn (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\hook\hvigor-lifecycle-hook.js:1:1696)
+    at configuration (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\internal\lifecycle\configuration.js:1:2727)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async start (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:2537)
+    at async boot (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\boot\index.js:1:1756)
+[2025-12-16T16:57:36.659] [WARN] debug-file - BUILD FAILED in 1 s 811 ms 
+[2025-12-16T16:57:36.677] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-12-16T16:57:36.678] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-12-16T16:57:36.771] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2025-12-16T16:57:36.772] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2025-12-16T16:57:36.773] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2025-12-16T16:57:36.775] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2025-12-16T16:57:36.776] [DEBUG] debug-file - Cleanup worker 0.
+[2025-12-16T16:57:36.776] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2025-12-16T16:57:36.776] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-12-16T16:57:36.776] [DEBUG] debug-file - Current resident worker size: 2.
+[2025-12-16T16:57:36.777] [DEBUG] debug-file - Cleanup worker 1.
+[2025-12-16T16:57:36.777] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2025-12-16T16:57:36.777] [DEBUG] debug-file - Current idle worker size: 0.
+[2025-12-16T16:57:36.777] [DEBUG] debug-file - Current resident worker size: 2.
+[2025-12-16T16:57:36.777] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-12-16T16:57:36.782] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T16:57:36.782] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T16:57:36.783] [DEBUG] debug-file - worker[0] exits with exit code 0.
+[2025-12-16T16:57:36.783] [DEBUG] debug-file - worker[1] exits with exit code 0.
+[2025-12-16T16:59:42.537] [DEBUG] debug-file - session manager: set active socket. socketId=ITfTc5HAbLORelQSAAAD
+[2025-12-16T16:59:42.545] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T16:59:42.556] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' }
+}
+[2025-12-16T16:59:42.558] [DEBUG] debug-file - Cache service initialization finished in 2 ms 
+[2025-12-16T16:59:42.566] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T16:59:42.571] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2025-12-16T16:59:42.571] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2025-12-16T16:59:42.576] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-12-16T16:59:42.576] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-12-16T16:59:42.576] [DEBUG] debug-file - Product 'default' build option: {}
+[2025-12-16T16:59:42.576] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-12-16T16:59:42.578] [DEBUG] debug-file - Product 'default' using build option: {
+  "debuggable": true
+} in this build.
+[2025-12-16T16:59:42.579] [DEBUG] debug-file - not found resModel json file in : D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\ohosTest\module.json5
+[2025-12-16T16:59:42.581] [DEBUG] debug-file - No signingConfig found, initRemoteHspCache failed.
+[2025-12-16T16:59:42.589] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-12-16T16:59:42.603] [DEBUG] debug-file - Sdk init in 22 ms 
+[2025-12-16T16:59:42.616] [DEBUG] debug-file - Project task initialization takes 11 ms 
+[2025-12-16T16:59:42.616] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T16:59:42.620] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T16:59:42.623] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2025-12-16T16:59:42.623] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2025-12-16T16:59:42.627] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-12-16T16:59:42.627] [DEBUG] debug-file - Target 'default' config: {}
+[2025-12-16T16:59:42.627] [DEBUG] debug-file - Target 'ohosTest' config: {}
+[2025-12-16T16:59:42.627] [DEBUG] debug-file - Module 'entry' target 'default' build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+}
+[2025-12-16T16:59:42.628] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option: {
+  "debuggable": true
+}
+[2025-12-16T16:59:42.628] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-12-16T16:59:42.628] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+} in this build.
+[2025-12-16T16:59:42.629] [DEBUG] debug-file - Module entry task initialization takes 1 ms 
+[2025-12-16T16:59:42.629] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T16:59:42.674] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 45 ms 
+[2025-12-16T16:59:42.675] [DEBUG] debug-file - project has submodules:entry
+[2025-12-16T16:59:42.676] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-12-16T16:59:42.682] [DEBUG] debug-file - load to the disk finished
+[2025-12-16T16:59:42.683] [DEBUG] debug-file - Module calculator-master Collected Dependency: 
+[2025-12-16T16:59:42.683] [DEBUG] debug-file - Module calculator-master's total dependency: 0
+[2025-12-16T16:59:42.685] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2025-12-16T16:59:42.685] [DEBUG] debug-file - Module entry's total dependency: 0
+[2025-12-16T16:59:42.689] [DEBUG] debug-file - Configuration phase cost:127 ms 
+[2025-12-16T16:59:42.691] [DEBUG] debug-file - Configuration task cost before running: 143 ms 
+[2025-12-16T16:59:42.691] [DEBUG] debug-file - Executing task :entry:init
+[2025-12-16T16:59:42.692] [DEBUG] debug-file - entry : init cost memory 0.0189361572265625
+[2025-12-16T16:59:42.692] [DEBUG] debug-file - runTaskFromQueue task cost before running: 144 ms 
+[2025-12-16T16:59:42.692] [INFO] debug-file - Finished :entry:init... after 1 ms 
+[2025-12-16T16:59:42.692] [DEBUG] debug-file - Executing task ::init
+[2025-12-16T16:59:42.692] [DEBUG] debug-file - calculator-master : init cost memory 0.0126953125
+[2025-12-16T16:59:42.692] [DEBUG] debug-file - runTaskFromQueue task cost before running: 144 ms 
+[2025-12-16T16:59:42.693] [INFO] debug-file - Finished ::init... after 1 ms 
+[2025-12-16T16:59:42.705] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+} in this build.
+[2025-12-16T16:59:42.707] [DEBUG] debug-file - Module 'entry' target 'ohosTest' using build option: {
+  "debuggable": true
+} in this build.
+[2025-12-16T16:59:42.710] [DEBUG] debug-file - There's no busy workers and idle workers need cleanup.
+[2025-12-16T16:59:42.711] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-12-16T16:59:42.717] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-12-16T16:59:42.718] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-12-16T16:59:42.758] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T16:59:42.758] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T17:00:11.094] [DEBUG] debug-file - session manager: set active socket. socketId=GhxSv_w1Vt3R2YEFAAAF
+[2025-12-16T17:00:11.102] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T17:00:11.113] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' }
+}
+[2025-12-16T17:00:11.113] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2025-12-16T17:00:11.122] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T17:00:11.128] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2025-12-16T17:00:11.128] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2025-12-16T17:00:11.134] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-12-16T17:00:11.134] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-12-16T17:00:11.134] [DEBUG] debug-file - Product 'default' build option: {}
+[2025-12-16T17:00:11.134] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-12-16T17:00:11.135] [DEBUG] debug-file - Product 'default' using build option: {
+  "debuggable": true
+} in this build.
+[2025-12-16T17:00:11.135] [DEBUG] debug-file - not found resModel json file in : D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\ohosTest\module.json5
+[2025-12-16T17:00:11.143] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-12-16T17:00:11.158] [DEBUG] debug-file - Sdk init in 20 ms 
+[2025-12-16T17:00:11.170] [DEBUG] debug-file - Project task initialization takes 12 ms 
+[2025-12-16T17:00:11.170] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T17:00:11.174] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T17:00:11.176] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2025-12-16T17:00:11.176] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2025-12-16T17:00:11.180] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-12-16T17:00:11.181] [DEBUG] debug-file - Target 'default' config: {}
+[2025-12-16T17:00:11.181] [DEBUG] debug-file - Target 'ohosTest' config: {}
+[2025-12-16T17:00:11.181] [DEBUG] debug-file - Module 'entry' target 'default' build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+}
+[2025-12-16T17:00:11.181] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option: {
+  "debuggable": true
+}
+[2025-12-16T17:00:11.181] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-12-16T17:00:11.181] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+} in this build.
+[2025-12-16T17:00:11.182] [DEBUG] debug-file - Module entry task initialization takes 1 ms 
+[2025-12-16T17:00:11.183] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T17:00:11.226] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 43 ms 
+[2025-12-16T17:00:11.227] [DEBUG] debug-file - project has submodules:entry
+[2025-12-16T17:00:11.228] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-12-16T17:00:11.233] [DEBUG] debug-file - load to the disk finished
+[2025-12-16T17:00:11.234] [DEBUG] debug-file - Module calculator-master Collected Dependency: 
+[2025-12-16T17:00:11.234] [DEBUG] debug-file - Module calculator-master's total dependency: 0
+[2025-12-16T17:00:11.236] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2025-12-16T17:00:11.236] [DEBUG] debug-file - Module entry's total dependency: 0
+[2025-12-16T17:00:11.237] [DEBUG] debug-file - Configuration phase cost:121 ms 
+[2025-12-16T17:00:11.238] [DEBUG] debug-file - Configuration task cost before running: 134 ms 
+[2025-12-16T17:00:11.239] [DEBUG] debug-file - Executing task :entry:init
+[2025-12-16T17:00:11.239] [DEBUG] debug-file - entry : init cost memory 0.01447296142578125
+[2025-12-16T17:00:11.239] [DEBUG] debug-file - runTaskFromQueue task cost before running: 134 ms 
+[2025-12-16T17:00:11.239] [INFO] debug-file - Finished :entry:init... after 1 ms 
+[2025-12-16T17:00:11.239] [DEBUG] debug-file - Executing task ::init
+[2025-12-16T17:00:11.239] [DEBUG] debug-file - calculator-master : init cost memory 0.0119171142578125
+[2025-12-16T17:00:11.239] [DEBUG] debug-file - runTaskFromQueue task cost before running: 135 ms 
+[2025-12-16T17:00:11.239] [INFO] debug-file - Finished ::init... after 1 ms 
+[2025-12-16T17:00:11.250] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+} in this build.
+[2025-12-16T17:00:11.252] [DEBUG] debug-file - Module 'entry' target 'ohosTest' using build option: {
+  "debuggable": true
+} in this build.
+[2025-12-16T17:00:11.253] [DEBUG] debug-file - There's no busy workers and idle workers need cleanup.
+[2025-12-16T17:00:11.254] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-12-16T17:00:11.260] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-12-16T17:00:11.261] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-12-16T17:00:11.284] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T17:00:11.284] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T17:01:02.005] [DEBUG] debug-file - session manager: set active socket. socketId=R6Nm6-KNvNk8WdAWAAAH
+[2025-12-16T17:01:02.010] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T17:01:02.019] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' }
+}
+[2025-12-16T17:01:02.020] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2025-12-16T17:01:02.026] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T17:01:02.030] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2025-12-16T17:01:02.030] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2025-12-16T17:01:02.035] [DEBUG] debug-file - Start initialize project's product build option map with build mode debug.
+[2025-12-16T17:01:02.035] [DEBUG] debug-file - Picking option from product 'default' with build mode 'debug'.
+[2025-12-16T17:01:02.035] [DEBUG] debug-file - Product 'default' build option: {}
+[2025-12-16T17:01:02.036] [DEBUG] debug-file - End initialize project's product build option map with build mode 'debug'.
+[2025-12-16T17:01:02.037] [DEBUG] debug-file - Product 'default' using build option: {
+  "debuggable": true
+} in this build.
+[2025-12-16T17:01:02.037] [DEBUG] debug-file - not found resModel json file in : D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\ohosTest\module.json5
+[2025-12-16T17:01:02.045] [DEBUG] debug-file - Start recording SDK configuration permission data.
+[2025-12-16T17:01:02.059] [DEBUG] debug-file - Sdk init in 20 ms 
+[2025-12-16T17:01:02.073] [DEBUG] debug-file - Project task initialization takes 13 ms 
+[2025-12-16T17:01:02.073] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\hvigorfile.ts
+[2025-12-16T17:01:02.077] [DEBUG] debug-file - hvigorfile, resolving D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T17:01:02.081] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2025-12-16T17:01:02.081] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2025-12-16T17:01:02.085] [DEBUG] debug-file - Start initialize module-target build option map, moduleName=entry, buildMode=debug
+[2025-12-16T17:01:02.085] [DEBUG] debug-file - Target 'default' config: {}
+[2025-12-16T17:01:02.086] [DEBUG] debug-file - Target 'ohosTest' config: {}
+[2025-12-16T17:01:02.086] [DEBUG] debug-file - Module 'entry' target 'default' build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+}
+[2025-12-16T17:01:02.086] [DEBUG] debug-file - Module 'entry' target 'ohosTest' build option: {
+  "debuggable": true
+}
+[2025-12-16T17:01:02.086] [DEBUG] debug-file - End initialize module-target build option map, moduleName=entry
+[2025-12-16T17:01:02.086] [DEBUG] debug-file - Module 'entry' target 'default' using build option: {
+  "debuggable": true,
+  "copyFrom": "default"
+} in this build.
+[2025-12-16T17:01:02.089] [DEBUG] debug-file - Module entry task initialization takes 1 ms 
+[2025-12-16T17:01:02.089] [DEBUG] debug-file - hvigorfile, resolve finished D:\DEVECO_Calculator\calculator-master\calculator-master\entry\hvigorfile.ts
+[2025-12-16T17:01:02.131] [DEBUG] debug-file - hvigorfile, resolve hvigorfile dependencies in 42 ms 
+[2025-12-16T17:01:02.132] [DEBUG] debug-file - project has submodules:entry
+[2025-12-16T17:01:02.133] [DEBUG] debug-file - start to load updatedOhPackageInfo to the disk
+[2025-12-16T17:01:02.138] [DEBUG] debug-file - load to the disk finished
+[2025-12-16T17:01:02.139] [DEBUG] debug-file - Module calculator-master Collected Dependency: 
+[2025-12-16T17:01:02.139] [DEBUG] debug-file - Module calculator-master's total dependency: 0
+[2025-12-16T17:01:02.140] [DEBUG] debug-file - Module entry Collected Dependency: 
+[2025-12-16T17:01:02.140] [DEBUG] debug-file - Module entry's total dependency: 0
+[2025-12-16T17:01:02.142] [DEBUG] debug-file - Configuration phase cost:120 ms 
+[2025-12-16T17:01:02.143] [DEBUG] debug-file - Configuration task cost before running: 131 ms 
+[2025-12-16T17:01:02.145] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.145] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.145] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.148] [DEBUG] debug-file - Executing task :entry:default@PreBuild
+[2025-12-16T17:01:02.281] [DEBUG] debug-file - current product is not Atomic service.
+[2025-12-16T17:01:02.281] [DEBUG] debug-file - Use tool [win32: JAVA_HOME, CLASSPATH]
+ [
+  { JAVA_HOME: 'C:\\Program Files\\Huawei\\DevEco Studio\\jbr' },
+  { CLASSPATH: undefined }
+]
+[2025-12-16T17:01:02.282] [DEBUG] debug-file - Use tool [win32: NODE_HOME]
+ [
+  {
+    NODE_HOME: 'C:\\Program Files\\Huawei\\DevEco Studio\\tools\\node'
+  }
+]
+[2025-12-16T17:01:02.282] [DEBUG] debug-file - entry : default@PreBuild cost memory 2.8023681640625
+[2025-12-16T17:01:02.282] [DEBUG] debug-file - runTaskFromQueue task cost before running: 270 ms 
+[2025-12-16T17:01:02.285] [INFO] debug-file - Finished :entry:default@PreBuild... after 135 ms 
+[2025-12-16T17:01:02.286] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.287] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.287] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.288] [DEBUG] debug-file - Executing task :entry:default@GenerateMetadata
+[2025-12-16T17:01:02.289] [DEBUG] debug-file - Task 'entry:default@GenerateMetadata' cost while wrapping incremental declarations: 1 ms 
+[2025-12-16T17:01:02.292] [DEBUG] debug-file - entry : default@GenerateMetadata cost memory 0.08428192138671875
+[2025-12-16T17:01:02.292] [DEBUG] debug-file - runTaskFromQueue task cost before running: 280 ms 
+[2025-12-16T17:01:02.292] [INFO] debug-file - Finished :entry:default@GenerateMetadata... after 4 ms 
+[2025-12-16T17:01:02.294] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.294] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.294] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.294] [DEBUG] debug-file - Executing task :entry:default@ConfigureCmake
+[2025-12-16T17:01:02.295] [DEBUG] debug-file - entry : default@ConfigureCmake cost memory 0.013031005859375
+[2025-12-16T17:01:02.295] [DEBUG] debug-file - runTaskFromQueue task cost before running: 283 ms 
+[2025-12-16T17:01:02.295] [INFO] debug-file - Finished :entry:default@ConfigureCmake... after 1 ms 
+[2025-12-16T17:01:02.296] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.296] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.296] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.297] [DEBUG] debug-file - Executing task :entry:default@MergeProfile
+[2025-12-16T17:01:02.298] [DEBUG] debug-file - Change app api release type with 'Release'
+[2025-12-16T17:01:02.298] [DEBUG] debug-file - Change app compile API version with '5.0.0.71'
+[2025-12-16T17:01:02.298] [DEBUG] debug-file - Change app target API version with '12'
+[2025-12-16T17:01:02.298] [DEBUG] debug-file - Change app minimum API version with '12'
+[2025-12-16T17:01:02.298] [DEBUG] debug-file - Use cli appEnvironment
+[2025-12-16T17:01:02.300] [DEBUG] debug-file - entry : default@MergeProfile cost memory 0.15041351318359375
+[2025-12-16T17:01:02.300] [DEBUG] debug-file - runTaskFromQueue task cost before running: 289 ms 
+[2025-12-16T17:01:02.301] [INFO] debug-file - Finished :entry:default@MergeProfile... after 4 ms 
+[2025-12-16T17:01:02.302] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.302] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.302] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.303] [DEBUG] debug-file - Executing task :entry:default@CreateBuildProfile
+[2025-12-16T17:01:02.304] [DEBUG] debug-file - Task 'entry:default@CreateBuildProfile' cost while wrapping incremental declarations: 1 ms 
+[2025-12-16T17:01:02.306] [DEBUG] debug-file - entry : default@CreateBuildProfile cost memory 0.09392547607421875
+[2025-12-16T17:01:02.306] [DEBUG] debug-file - runTaskFromQueue task cost before running: 295 ms 
+[2025-12-16T17:01:02.307] [INFO] debug-file - Finished :entry:default@CreateBuildProfile... after 4 ms 
+[2025-12-16T17:01:02.308] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.308] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.308] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.309] [DEBUG] debug-file - Executing task :entry:default@PreCheckSyscap
+[2025-12-16T17:01:02.310] [DEBUG] debug-file - entry : default@PreCheckSyscap cost memory 0.0162200927734375
+[2025-12-16T17:01:02.310] [DEBUG] debug-file - runTaskFromQueue task cost before running: 298 ms 
+[2025-12-16T17:01:02.310] [INFO] debug-file - Finished :entry:default@PreCheckSyscap... after 1 ms 
+[2025-12-16T17:01:02.312] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.312] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.312] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.317] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgContextInfo
+[2025-12-16T17:01:02.318] [DEBUG] debug-file - Task 'entry:default@GeneratePkgContextInfo' cost while wrapping incremental declarations: 1 ms 
+[2025-12-16T17:01:02.318] [DEBUG] debug-file - entry : default@GeneratePkgContextInfo cost memory 0.040771484375
+[2025-12-16T17:01:02.318] [DEBUG] debug-file - runTaskFromQueue task cost before running: 306 ms 
+[2025-12-16T17:01:02.318] [INFO] debug-file - Finished :entry:default@GeneratePkgContextInfo... after 1 ms 
+[2025-12-16T17:01:02.320] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.320] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.320] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.321] [DEBUG] debug-file - Executing task :entry:default@ProcessIntegratedHsp
+[2025-12-16T17:01:02.322] [DEBUG] debug-file - entry : default@ProcessIntegratedHsp cost memory 0.27706146240234375
+[2025-12-16T17:01:02.322] [DEBUG] debug-file - runTaskFromQueue task cost before running: 310 ms 
+[2025-12-16T17:01:02.322] [INFO] debug-file - Finished :entry:default@ProcessIntegratedHsp... after 1 ms 
+[2025-12-16T17:01:02.324] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.324] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.324] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.324] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithCmake
+[2025-12-16T17:01:02.325] [DEBUG] debug-file - entry : default@BuildNativeWithCmake cost memory 0.01462554931640625
+[2025-12-16T17:01:02.325] [DEBUG] debug-file - runTaskFromQueue task cost before running: 313 ms 
+[2025-12-16T17:01:02.325] [INFO] debug-file - Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+[2025-12-16T17:01:02.326] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.326] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.326] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.327] [DEBUG] debug-file - Executing task :entry:default@MakePackInfo
+[2025-12-16T17:01:02.329] [DEBUG] debug-file - Module Pack Info:  {
+  summary: {
+    app: { bundleName: 'c***c', bundleType: 'app', version: [Object] },
+    modules: [ [Object] ]
+  },
+  packages: [
+    {
+      deviceType: [Array],
+      moduleType: 'entry',
+      deliveryWithInstall: true,
+      name: 'entry-default'
+    }
+  ]
+}
+[2025-12-16T17:01:02.331] [DEBUG] debug-file - entry : default@MakePackInfo cost memory 0.15679168701171875
+[2025-12-16T17:01:02.331] [DEBUG] debug-file - runTaskFromQueue task cost before running: 319 ms 
+[2025-12-16T17:01:02.332] [INFO] debug-file - Finished :entry:default@MakePackInfo... after 5 ms 
+[2025-12-16T17:01:02.333] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.333] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.334] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.335] [DEBUG] debug-file - Executing task :entry:default@ProcessProfile
+[2025-12-16T17:01:02.336] [DEBUG] debug-file - [
+  'C:\\Program Files\\Huawei\\DevEco Studio\\tools\\node\\node.exe',
+  'D:\\deveco\\12\\ets\\build-tools\\ets-loader\\bin\\ark\\ts2abc.js',
+  '--target-api-version',
+  '12',
+  '--target-api-sub-version',
+  'beta1'
+]
+[2025-12-16T17:01:02.495] [DEBUG] debug-file - 12.0.2.0
+[2025-12-16T17:01:02.497] [DEBUG] debug-file - entry : default@ProcessProfile cost memory 1.9584732055664062
+[2025-12-16T17:01:02.497] [DEBUG] debug-file - runTaskFromQueue task cost before running: 485 ms 
+[2025-12-16T17:01:02.497] [INFO] debug-file - Finished :entry:default@ProcessProfile... after 163 ms 
+[2025-12-16T17:01:02.500] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.500] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.500] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.501] [DEBUG] debug-file - Executing task :entry:default@SyscapTransform
+[2025-12-16T17:01:02.501] [DEBUG] debug-file - File: 'D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\syscap.json' from 'sysCapJsonPath' is not exists, just ignore.
+[2025-12-16T17:01:02.502] [DEBUG] debug-file - Task 'entry:default@SyscapTransform' cost while wrapping incremental declarations: 1 ms 
+[2025-12-16T17:01:02.514] [DEBUG] debug-file - default@SyscapTransform work[0] is submitted.
+[2025-12-16T17:01:02.515] [DEBUG] debug-file - default@SyscapTransform work[0] is pushed to ready queue.
+[2025-12-16T17:01:02.515] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.515] [DEBUG] debug-file - Create  resident worker with id: 16.
+[2025-12-16T17:01:02.517] [DEBUG] debug-file - default@SyscapTransform work[0] has been dispatched to worker[16].
+[2025-12-16T17:01:02.517] [DEBUG] debug-file - default@SyscapTransform work[0] is dispatched.
+[2025-12-16T17:01:02.517] [DEBUG] debug-file - entry : default@SyscapTransform cost memory 0.96075439453125
+[2025-12-16T17:01:02.520] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.520] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.520] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.521] [DEBUG] debug-file - Executing task :entry:default@ProcessRouterMap
+[2025-12-16T17:01:02.526] [DEBUG] debug-file - entry : default@ProcessRouterMap cost memory 0.09621429443359375
+[2025-12-16T17:01:02.526] [DEBUG] debug-file - runTaskFromQueue task cost before running: 514 ms 
+[2025-12-16T17:01:02.527] [INFO] debug-file - Finished :entry:default@ProcessRouterMap... after 5 ms 
+[2025-12-16T17:01:02.529] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.529] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.529] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.530] [DEBUG] debug-file - Executing task :entry:default@BuildNativeWithNinja
+[2025-12-16T17:01:02.533] [DEBUG] debug-file - entry : default@BuildNativeWithNinja cost memory 0.03586578369140625
+[2025-12-16T17:01:02.533] [DEBUG] debug-file - runTaskFromQueue task cost before running: 521 ms 
+[2025-12-16T17:01:02.533] [INFO] debug-file - Finished :entry:default@BuildNativeWithNinja... after 3 ms 
+[2025-12-16T17:01:02.535] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.535] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.535] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.536] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@ProcessResource
+[2025-12-16T17:01:02.539] [DEBUG] debug-file - Executing task :entry:default@ProcessResource
+[2025-12-16T17:01:02.541] [DEBUG] debug-file - entry : default@ProcessResource cost memory 0.104248046875
+[2025-12-16T17:01:02.542] [DEBUG] debug-file - runTaskFromQueue task cost before running: 530 ms 
+[2025-12-16T17:01:02.543] [INFO] debug-file - Finished :entry:default@ProcessResource... after 4 ms 
+[2025-12-16T17:01:02.545] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.545] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.545] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.548] [DEBUG] debug-file - Executing task :entry:default@GenerateLoaderJson
+[2025-12-16T17:01:02.559] [DEBUG] debug-file - entry : default@GenerateLoaderJson cost memory 0.9937591552734375
+[2025-12-16T17:01:02.559] [DEBUG] debug-file - runTaskFromQueue task cost before running: 548 ms 
+[2025-12-16T17:01:02.562] [INFO] debug-file - Finished :entry:default@GenerateLoaderJson... after 12 ms 
+[2025-12-16T17:01:02.564] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.564] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.564] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.564] [DEBUG] debug-file - Executing task :entry:default@ProcessLibs
+[2025-12-16T17:01:02.569] [DEBUG] debug-file - default@ProcessLibs work[1] is submitted.
+[2025-12-16T17:01:02.570] [DEBUG] debug-file - default@ProcessLibs work[1] is pushed to ready queue.
+[2025-12-16T17:01:02.570] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.570] [DEBUG] debug-file - A work dispatched to worker[16] failed because of worker busy.
+[2025-12-16T17:01:02.570] [DEBUG] debug-file - Create  resident worker with id: 15.
+[2025-12-16T17:01:02.571] [DEBUG] debug-file - default@ProcessLibs work[1] has been dispatched to worker[15].
+[2025-12-16T17:01:02.571] [DEBUG] debug-file - default@ProcessLibs work[1] is dispatched.
+[2025-12-16T17:01:02.571] [DEBUG] debug-file - entry : default@ProcessLibs cost memory 0.47601318359375
+[2025-12-16T17:01:02.572] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.573] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.573] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.573] [DEBUG] debug-file - restool module names: entry; moduleName=entry, taskName=default@CompileResource
+[2025-12-16T17:01:02.575] [DEBUG] debug-file - Executing task :entry:default@CompileResource
+[2025-12-16T17:01:02.608] [DEBUG] debug-file - Use tool [D:\deveco\12\toolchains\restool.exe]
+ [
+  'D:\\deveco\\12\\toolchains\\restool.exe',
+  '-l',
+  'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\res\\default\\resConfig.json'
+]
+[2025-12-16T17:01:02.610] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 209539072,
+  heapTotal: 134881280,
+  heapUsed: 107251752,
+  external: 3176438,
+  arrayBuffers: 149293
+} os memoryUsage :15.180023193359375
+[2025-12-16T17:01:02.771] [DEBUG] debug-file - Info: restool resources compile success.
+
+[2025-12-16T17:01:02.778] [DEBUG] debug-file - entry : default@CompileResource cost memory -4.090919494628906
+[2025-12-16T17:01:02.778] [DEBUG] debug-file - runTaskFromQueue task cost before running: 767 ms 
+[2025-12-16T17:01:02.779] [INFO] debug-file - Finished :entry:default@CompileResource... after 204 ms 
+[2025-12-16T17:01:02.781] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.781] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.781] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.783] [DEBUG] debug-file - Executing task :entry:default@CompileArkTS
+[2025-12-16T17:01:02.797] [DEBUG] debug-file - build config:
+[2025-12-16T17:01:02.797] [DEBUG] debug-file - {
+  moduleType: 'entry',
+  perf: 0,
+  targetName: '.default',
+  packageManagerType: 'ohpm',
+  localPropertiesPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\local.properties',
+  isPreview: false,
+  isOhosTest: false,
+  isLocalTest: false,
+  buildMode: 'Debug',
+  watchMode: 'false',
+  aceProfilePath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile',
+  etsLoaderPath: 'D:\\deveco\\12\\ets\\build-tools\\ets-loader',
+  modulePath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry',
+  testFrameworkPar: {
+    testMode: undefined,
+    coveragePathFilter: undefined,
+    coverageMode: undefined
+  },
+  needCoverageInsert: false,
+  debugLine: false,
+  projectTopDir: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master',
+  compileSdkVersion: 12,
+  compatibleSdkVersion: 12,
+  compatibleSdkVersionStage: 'beta1',
+  bundleName: 'c***c',
+  etsLoaderVersion: '5.0.0.71',
+  etsLoaderReleaseType: 'Release',
+  aotCompileMode: 'type',
+  apPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\modules.ap',
+  entryModuleName: 'entry',
+  entryModuleVersion: '1.0.0',
+  entryPackageName: 'entry',
+  allModuleNameHash: 'c5a2c5e1bb7e89f52b53a7e5c922a69e',
+  externalApiPaths: [],
+  compilerTypes: undefined,
+  isCrossplatform: false,
+  hvigorPluginFile: undefined,
+  compilePluginPath: undefined,
+  buildGeneratedProfilePath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\generated\\profile\\default',
+  bundleType: 'app',
+  arkTSVersion: undefined,
+  apiVersion: 12,
+  needCompleteSourcesMap: false,
+  isFaMode: false,
+  strictMode: undefined,
+  buildDir: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build',
+  deviceTypes: [ 'default' ],
+  useNormalizedOHMUrl: false,
+  pkgContextInfo: undefined,
+  ohPackagePathMap: {},
+  dependencyAliasMap: {},
+  permission: { requestPermissions: undefined, definePermissions: undefined },
+  integratedHsp: false,
+  projectArkOption: undefined,
+  sourceMapDir: undefined,
+  branchElimination: false,
+  transformLib: undefined,
+  caseSensitiveCheck: false,
+  tsImportSendable: false,
+  resolveConflictMode: true,
+  depName2RootPath: {},
+  rootPathSet: [ 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master' ],
+  useNativeResolver: true,
+  shouldEmitJs: true,
+  aceModuleJsonPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\res\\default\\module.json',
+  appResource: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\res\\default\\ResourceTable.txt',
+  rawFileResource: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\res\\default\\resources\\rawfile',
+  resourceTableHash: '30112d1782f96a6936702f7a85f34028',
+  runtimeOS: 'OpenHarmony',
+  sdkInfo: 'true:12:5.0.0.71:Release',
+  aceModuleRoot: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\ets',
+  compileMode: 'esmodule',
+  aceSuperVisualPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main\\supervisual',
+  aceBuildJson: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\loader\\default\\loader.json',
+  cachePath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule\\debug',
+  aceModuleBuild: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\loader_out\\default\\ets',
+  supportChunks: true,
+  declaredFilesPath: undefined,
+  pkgNameToPkgBriefInfo: {
+    entry: {
+      pkgRoot: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry',
+      originalSourceRoots: undefined,
+      sourceRoots: [Array],
+      pkgName: 'entry'
+    }
+  },
+  projectModel: {
+    'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\main': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry',
+      belongProjectPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master'
+    },
+    'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\src\\ohosTest\\ets': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry',
+      belongProjectPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master'
+    },
+    'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\src\\ohosTest': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry',
+      belongProjectPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master'
+    },
+    'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry': {
+      moduleName: 'entry',
+      modulePkgPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry',
+      belongProjectPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master'
+    },
+    'D:\\DEVECO_Calculator\\calculator-master\\calculator-master': {
+      moduleName: 'calculator-master',
+      modulePkgPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master',
+      belongProjectPath: 'D:\\DEVECO_Calculator\\calculator-master\\calculator-master'
+    }
+  },
+  pkgJsonFileHash: '079d26da29022f0ca1d6fdbc10969146',
+  allModulePaths: [
+    'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry',
+    'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry',
+    'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry',
+    'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry'
+  ],
+  routerMap: {},
+  obfuscationOptions: undefined,
+  compileBlockPkg: [],
+  mockParams: {
+    decorator: '@MockSetup',
+    packageName: '@ohos/hamock',
+    etsSourceRootPath: 'src/main/ets',
+    mockConfigPath: undefined,
+    mockConfigKey2ModuleInfo: {}
+  },
+  otherPaths: {
+    'entry/*': [
+      '..\\*',
+      '..\\..\\..\\build\\default\\generated\\profile\\default\\*'
+    ]
+  },
+  collectImportersConfig: undefined
+}
+[2025-12-16T17:01:02.798] [DEBUG] debug-file - default@CompileArkTS work[2] is submitted.
+[2025-12-16T17:01:02.799] [DEBUG] debug-file - default@CompileArkTS work[2] is pushed to ready queue.
+[2025-12-16T17:01:02.799] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.799] [DEBUG] debug-file - A work dispatched to worker[16] failed because of worker busy.
+[2025-12-16T17:01:02.799] [DEBUG] debug-file - A work dispatched to worker[15] failed because of worker busy.
+[2025-12-16T17:01:02.799] [DEBUG] debug-file - A work dispatched to worker[14] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.799] [DEBUG] debug-file - A work dispatched to worker[13] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.799] [DEBUG] debug-file - A work dispatched to worker[12] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.800] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.800] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.800] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.800] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.800] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.800] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.800] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.800] [DEBUG] debug-file - Create  resident worker with id: 4.
+[2025-12-16T17:01:02.801] [DEBUG] debug-file - default@CompileArkTS work[2] has been dispatched to worker[4].
+[2025-12-16T17:01:02.801] [DEBUG] debug-file - default@CompileArkTS work[2] is dispatched.
+[2025-12-16T17:01:02.801] [DEBUG] debug-file - CopyResources startTime: 3214646349500
+[2025-12-16T17:01:02.801] [DEBUG] debug-file - default@CompileArkTS work[3] is submitted.
+[2025-12-16T17:01:02.801] [DEBUG] debug-file - default@CompileArkTS work[3] is pushed to ready queue.
+[2025-12-16T17:01:02.801] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.802] [DEBUG] debug-file - A work dispatched to worker[16] failed because of worker busy.
+[2025-12-16T17:01:02.802] [DEBUG] debug-file - A work dispatched to worker[15] failed because of worker busy.
+[2025-12-16T17:01:02.802] [DEBUG] debug-file - Create  resident worker with id: 14.
+[2025-12-16T17:01:02.802] [DEBUG] debug-file - default@CompileArkTS work[3] has been dispatched to worker[14].
+[2025-12-16T17:01:02.803] [DEBUG] debug-file - default@CompileArkTS work[3] is dispatched.
+[2025-12-16T17:01:02.808] [DEBUG] debug-file - default@CompileArkTS work[4] is submitted.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - default@CompileArkTS work[4] is pushed to ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[16] failed because of worker busy.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[15] failed because of worker busy.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[14] failed because of worker busy.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[13] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[12] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[11] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[10] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[9] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[8] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[7] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[6] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[5] failed because unable to get work from ready queue.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - A work dispatched to worker[4] failed because of worker busy.
+[2025-12-16T17:01:02.809] [DEBUG] debug-file - Create  resident worker with id: 3.
+[2025-12-16T17:01:02.810] [DEBUG] debug-file - default@CompileArkTS work[4] has been dispatched to worker[3].
+[2025-12-16T17:01:02.810] [DEBUG] debug-file - default@CompileArkTS work[4] is dispatched.
+[2025-12-16T17:01:02.810] [DEBUG] debug-file - entry : default@CompileArkTS cost memory 2.4903030395507812
+[2025-12-16T17:01:02.812] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.812] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:02.812] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:02.814] [DEBUG] debug-file - Executing task :entry:default@BuildJS
+[2025-12-16T17:01:02.818] [DEBUG] debug-file - entry : default@BuildJS cost memory 0.28055572509765625
+[2025-12-16T17:01:02.818] [DEBUG] debug-file - runTaskFromQueue task cost before running: 806 ms 
+[2025-12-16T17:01:02.818] [INFO] debug-file - Finished :entry:default@BuildJS... after 5 ms 
+[2025-12-16T17:01:03.326] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 456880128,
+  heapTotal: 74702848,
+  heapUsed: 47889304,
+  external: 13234917,
+  arrayBuffers: 11182615
+} os memoryUsage :15.460285186767578
+[2025-12-16T17:01:03.435] [DEBUG] debug-file - worker[16] has one work done.
+[2025-12-16T17:01:03.436] [DEBUG] debug-file - default@SyscapTransform work[0] done.
+[2025-12-16T17:01:03.436] [DEBUG] debug-file - A work dispatched to worker[16] failed because unable to get work from ready queue.
+[2025-12-16T17:01:03.437] [INFO] debug-file - Finished :entry:default@SyscapTransform... after 129 ms 
+[2025-12-16T17:01:03.467] [DEBUG] debug-file - worker[15] has one work done.
+[2025-12-16T17:01:03.467] [DEBUG] debug-file - default@ProcessLibs work[1] done.
+[2025-12-16T17:01:03.467] [DEBUG] debug-file - A work dispatched to worker[15] failed because unable to get work from ready queue.
+[2025-12-16T17:01:03.469] [INFO] debug-file - Finished :entry:default@ProcessLibs... after 8 ms 
+[2025-12-16T17:01:03.471] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:03.471] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:03.472] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:03.473] [DEBUG] debug-file - Executing task :entry:default@DoNativeStrip
+[2025-12-16T17:01:03.474] [DEBUG] debug-file - Task 'entry:default@DoNativeStrip' cost while wrapping incremental declarations: 1 ms 
+[2025-12-16T17:01:03.474] [DEBUG] debug-file - default@DoNativeStrip work[5] is submitted.
+[2025-12-16T17:01:03.475] [DEBUG] debug-file - default@DoNativeStrip work[5] is pushed to ready queue.
+[2025-12-16T17:01:03.475] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-12-16T17:01:03.475] [DEBUG] debug-file - default@DoNativeStrip work[5] has been dispatched to worker[16].
+[2025-12-16T17:01:03.475] [DEBUG] debug-file - default@DoNativeStrip work[5] is dispatched.
+[2025-12-16T17:01:03.475] [DEBUG] debug-file - entry : default@DoNativeStrip cost memory 0.1637420654296875
+[2025-12-16T17:01:03.548] [DEBUG] debug-file - worker[14] has one work done.
+[2025-12-16T17:01:03.548] [DEBUG] debug-file - CopyResources is end, endTime: 3215393304600
+[2025-12-16T17:01:03.548] [DEBUG] debug-file - default@CompileArkTS work[3] done.
+[2025-12-16T17:01:03.548] [DEBUG] debug-file - A work dispatched to worker[14] failed because unable to get work from ready queue.
+[2025-12-16T17:01:03.578] [DEBUG] debug-file - worker[16] has one work done.
+[2025-12-16T17:01:03.578] [DEBUG] debug-file - default@DoNativeStrip work[5] done.
+[2025-12-16T17:01:03.578] [DEBUG] debug-file - A work dispatched to worker[16] failed because unable to get work from ready queue.
+[2025-12-16T17:01:03.578] [INFO] debug-file - Finished :entry:default@DoNativeStrip... after 11 ms 
+[2025-12-16T17:01:03.579] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:03.580] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:03.580] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:03.581] [DEBUG] debug-file - Executing task :entry:default@CacheNativeLibs
+[2025-12-16T17:01:03.581] [DEBUG] debug-file - Task 'entry:default@CacheNativeLibs' cost while wrapping incremental declarations: 1 ms 
+[2025-12-16T17:01:03.582] [DEBUG] debug-file - default@CacheNativeLibs work[6] is submitted.
+[2025-12-16T17:01:03.582] [DEBUG] debug-file - default@CacheNativeLibs work[6] is pushed to ready queue.
+[2025-12-16T17:01:03.582] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-12-16T17:01:03.582] [DEBUG] debug-file - default@CacheNativeLibs work[6] has been dispatched to worker[16].
+[2025-12-16T17:01:03.582] [DEBUG] debug-file - default@CacheNativeLibs work[6] is dispatched.
+[2025-12-16T17:01:03.582] [DEBUG] debug-file - entry : default@CacheNativeLibs cost memory 0.1558990478515625
+[2025-12-16T17:01:04.523] [DEBUG] debug-file - worker[16] has one work done.
+[2025-12-16T17:01:04.523] [DEBUG] debug-file - default@CacheNativeLibs work[6] done.
+[2025-12-16T17:01:04.523] [DEBUG] debug-file - A work dispatched to worker[16] failed because unable to get work from ready queue.
+[2025-12-16T17:01:04.523] [INFO] debug-file - Finished :entry:default@CacheNativeLibs... after 5 ms 
+[2025-12-16T17:01:07.962] [DEBUG] debug-file - worker[3] has one work done.
+[2025-12-16T17:01:07.962] [DEBUG] debug-file - Ark compile task finished.finished time is 3219807044900
+[2025-12-16T17:01:07.966] [DEBUG] debug-file - default@CompileArkTS work[4] done.
+[2025-12-16T17:01:07.967] [DEBUG] debug-file - A work dispatched to worker[3] failed because unable to get work from ready queue.
+[2025-12-16T17:01:08.926] [DEBUG] debug-file - worker[4] has one work done.
+[2025-12-16T17:01:08.926] [DEBUG] debug-file - Ark compile task finished.finished time is 3220771037500
+[2025-12-16T17:01:08.930] [DEBUG] debug-file - default@CompileArkTS work[2] done.
+[2025-12-16T17:01:08.930] [DEBUG] debug-file - A work dispatched to worker[4] failed because unable to get work from ready queue.
+[2025-12-16T17:01:08.932] [INFO] debug-file - Finished :entry:default@CompileArkTS... after 4 s 366 ms 
+[2025-12-16T17:01:08.933] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:08.933] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:08.933] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:08.933] [DEBUG] debug-file - Executing task :entry:default@GeneratePkgModuleJson
+[2025-12-16T17:01:08.934] [DEBUG] debug-file - Task 'entry:default@GeneratePkgModuleJson' cost while wrapping incremental declarations: 1 ms 
+[2025-12-16T17:01:08.936] [DEBUG] debug-file - entry : default@GeneratePkgModuleJson cost memory 0.05938720703125
+[2025-12-16T17:01:08.936] [DEBUG] debug-file - runTaskFromQueue task cost before running: 6 s 924 ms 
+[2025-12-16T17:01:08.936] [INFO] debug-file - Finished :entry:default@GeneratePkgModuleJson... after 3 ms 
+[2025-12-16T17:01:08.939] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:08.939] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:08.939] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:08.942] [DEBUG] debug-file - Executing task :entry:default@PackageHap
+[2025-12-16T17:01:08.946] [DEBUG] debug-file - Use tool [D:\deveco\12\toolchains\lib\app_packing_tool.jar]
+ [
+  'java',
+  '-Dfile.encoding=GBK',
+  '-jar',
+  'D:\\deveco\\12\\toolchains\\lib\\app_packing_tool.jar',
+  '--mode',
+  'hap',
+  '--force',
+  'true',
+  '--lib-path',
+  'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\stripped_native_libs\\default',
+  '--json-path',
+  'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\package\\default\\module.json',
+  '--resources-path',
+  'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\res\\default\\resources',
+  '--index-path',
+  'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\res\\default\\resources.index',
+  '--pack-info-path',
+  'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\outputs\\default\\pack.info',
+  '--out-path',
+  'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\outputs\\default\\entry-default-unsigned.hap',
+  '--rpcid-path',
+  'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\syscap\\default\\rpcid.sc',
+  '--ets-path',
+  'D:\\DEVECO_Calculator\\calculator-master\\calculator-master\\entry\\build\\default\\intermediates\\loader_out\\default\\ets'
+]
+[2025-12-16T17:01:08.947] [DEBUG] debug-file - default@PackageHap work[7] is submitted.
+[2025-12-16T17:01:08.948] [DEBUG] debug-file - default@PackageHap work[7] is pushed to ready queue.
+[2025-12-16T17:01:08.948] [DEBUG] debug-file - A work dispatched to worker[17] failed because unable to get work from ready queue.
+[2025-12-16T17:01:08.948] [DEBUG] debug-file - default@PackageHap work[7] has been dispatched to worker[16].
+[2025-12-16T17:01:08.948] [DEBUG] debug-file - default@PackageHap work[7] is dispatched.
+[2025-12-16T17:01:08.950] [DEBUG] debug-file - entry : default@PackageHap cost memory 0.652099609375
+[2025-12-16T17:01:08.950] [DEBUG] debug-file - current process  memoryUsage: {
+  rss: 1141075968,
+  heapTotal: 103264256,
+  heapUsed: 78741784,
+  external: 15329852,
+  arrayBuffers: 11355398
+} os memoryUsage :15.99764633178711
+[2025-12-16T17:01:09.790] [DEBUG] debug-file - worker[16] has one work done.
+[2025-12-16T17:01:09.790] [DEBUG] debug-file - default@PackageHap work[7] done.
+[2025-12-16T17:01:09.790] [DEBUG] debug-file - A work dispatched to worker[16] failed because unable to get work from ready queue.
+[2025-12-16T17:01:09.792] [INFO] debug-file - Finished :entry:default@PackageHap... after 848 ms 
+[2025-12-16T17:01:09.794] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:09.794] [DEBUG] debug-file - jsonObjWithoutParam {} at undefined
+[2025-12-16T17:01:09.794] [DEBUG] debug-file - jsonObjWithoutParam {"license":"","devDependencies":{},"author":"","name":"entry","description":"Please describe the basic information.","main":"","version":"1.0.0","dependencies":{}} at undefined
+[2025-12-16T17:01:09.796] [DEBUG] debug-file - Executing task :entry:default@SignHap
+[2025-12-16T17:01:10.581] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"verify profile success"}
+[2025-12-16T17:01:10.587] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2025-12-16T17:01:10.871] [DEBUG] debug-file - java daemon socket received message:{"code":0,"message":"sign app success"}
+[2025-12-16T17:01:10.872] [DEBUG] debug-file - entry : default@SignHap cost memory -21.90862274169922
+[2025-12-16T17:01:10.872] [DEBUG] debug-file - runTaskFromQueue task cost before running: 8 s 860 ms 
+[2025-12-16T17:01:10.873] [INFO] debug-file - Finished :entry:default@SignHap... after 1 s 77 ms 
+[2025-12-16T17:01:10.874] [DEBUG] debug-file - Executing task :entry:assembleHap
+[2025-12-16T17:01:10.874] [DEBUG] debug-file - entry : assembleHap cost memory 0.0118560791015625
+[2025-12-16T17:01:10.874] [DEBUG] debug-file - runTaskFromQueue task cost before running: 8 s 863 ms 
+[2025-12-16T17:01:10.874] [INFO] debug-file - Finished :entry:assembleHap... after 1 ms 
+[2025-12-16T17:01:10.884] [DEBUG] debug-file - BUILD SUCCESSFUL in 8 s 872 ms 
+[2025-12-16T17:01:10.886] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\DEVECO_Calculator\calculator-master\calculator-master\AppScope\app.json5 cache by regenerate.
+[2025-12-16T17:01:10.886] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\module.json5 cache by regenerate.
+[2025-12-16T17:01:10.887] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\resources\base\profile\form_config.json cache by regenerate.
+[2025-12-16T17:01:10.887] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\DEVECO_Calculator\calculator-master\calculator-master\build-profile.json5 cache by regenerate.
+[2025-12-16T17:01:10.887] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build-profile.json5 cache by regenerate.
+[2025-12-16T17:01:10.887] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\resources\base\profile\main_pages.json cache by regenerate.
+[2025-12-16T17:01:10.887] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\DEVECO_Calculator\calculator-master\calculator-master\hvigor\hvigor-config.json5 cache by regenerate.
+[2025-12-16T17:01:10.888] [DEBUG] debug-file - Update task entry:default@PreBuild input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\oh-package.json5 cache by regenerate.
+[2025-12-16T17:01:10.888] [DEBUG] debug-file - Incremental task entry:default@PreBuild post-execution cost:3 ms .
+[2025-12-16T17:01:10.888] [DEBUG] debug-file - Update task entry:default@GenerateMetadata input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\module.json5 cache by regenerate.
+[2025-12-16T17:01:10.888] [DEBUG] debug-file - Update task entry:default@GenerateMetadata output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\hap_metadata\default\output_metadata.json cache.
+[2025-12-16T17:01:10.889] [DEBUG] debug-file - Incremental task entry:default@GenerateMetadata post-execution cost:1 ms .
+[2025-12-16T17:01:10.889] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:D:\DEVECO_Calculator\calculator-master\calculator-master\AppScope\app.json5 cache by regenerate.
+[2025-12-16T17:01:10.889] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:D:\DEVECO_Calculator\calculator-master\calculator-master\build-profile.json5 cache by regenerate.
+[2025-12-16T17:01:10.889] [DEBUG] debug-file - Update task entry:default@MergeProfile input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\module.json5 cache by regenerate.
+[2025-12-16T17:01:10.889] [DEBUG] debug-file - Update task entry:default@MergeProfile output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\merge_profile\default\module.json cache.
+[2025-12-16T17:01:10.890] [DEBUG] debug-file - Incremental task entry:default@MergeProfile post-execution cost:1 ms .
+[2025-12-16T17:01:10.890] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile input file:D:\DEVECO_Calculator\calculator-master\calculator-master\AppScope\app.json5 cache by regenerate.
+[2025-12-16T17:01:10.890] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile input file:D:\DEVECO_Calculator\calculator-master\calculator-master\build-profile.json5 cache by regenerate.
+[2025-12-16T17:01:10.890] [DEBUG] debug-file - Update task entry:default@CreateBuildProfile output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\generated\profile\default\BuildProfile.ets cache.
+[2025-12-16T17:01:10.890] [DEBUG] debug-file - Incremental task entry:default@CreateBuildProfile post-execution cost:1 ms .
+[2025-12-16T17:01:10.890] [DEBUG] debug-file - Update task entry:default@GeneratePkgContextInfo output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache.
+[2025-12-16T17:01:10.890] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgContextInfo post-execution cost:1 ms .
+[2025-12-16T17:01:10.891] [DEBUG] debug-file - Update task entry:default@ProcessIntegratedHsp output file:D:\DEVECO_Calculator\calculator-master\calculator-master\build\cache\default\integrated_hsp\integratedHspCache.json cache.
+[2025-12-16T17:01:10.891] [DEBUG] debug-file - Incremental task entry:default@ProcessIntegratedHsp post-execution cost:1 ms .
+[2025-12-16T17:01:10.891] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:D:\DEVECO_Calculator\calculator-master\calculator-master\AppScope\app.json5 cache by regenerate.
+[2025-12-16T17:01:10.891] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\module.json5 cache by regenerate.
+[2025-12-16T17:01:10.891] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:D:\DEVECO_Calculator\calculator-master\calculator-master\build-profile.json5 cache by regenerate.
+[2025-12-16T17:01:10.892] [DEBUG] debug-file - Update task entry:default@MakePackInfo input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\resources\base\profile\form_config.json cache by regenerate.
+[2025-12-16T17:01:10.892] [DEBUG] debug-file - Update task entry:default@MakePackInfo output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\outputs\default\pack.info cache.
+[2025-12-16T17:01:10.893] [DEBUG] debug-file - Incremental task entry:default@MakePackInfo post-execution cost:2 ms .
+[2025-12-16T17:01:10.893] [DEBUG] debug-file - Update task entry:default@ProcessProfile input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\merge_profile\default\module.json cache by regenerate.
+[2025-12-16T17:01:10.893] [DEBUG] debug-file - Update task entry:default@ProcessProfile output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\process_profile\default\module.json cache.
+[2025-12-16T17:01:10.893] [DEBUG] debug-file - Incremental task entry:default@ProcessProfile post-execution cost:1 ms .
+[2025-12-16T17:01:10.894] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\deveco\12\toolchains\syscap_tool.exe cache by regenerate.
+[2025-12-16T17:01:10.894] [DEBUG] debug-file - Update task entry:default@SyscapTransform input file:D:\deveco\12\ets\api\device-define cache by regenerate.
+[2025-12-16T17:01:10.895] [DEBUG] debug-file - Update task entry:default@SyscapTransform output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\syscap\default\rpcid.sc cache.
+[2025-12-16T17:01:10.895] [DEBUG] debug-file - Incremental task entry:default@SyscapTransform post-execution cost:2 ms .
+[2025-12-16T17:01:10.896] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\oh-package.json5 cache by regenerate.
+[2025-12-16T17:01:10.896] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\oh-package.json5 cache by regenerate.
+[2025-12-16T17:01:10.896] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\module.json5 cache by regenerate.
+[2025-12-16T17:01:10.896] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\router_map\default\temp-router-map.json cache.
+[2025-12-16T17:01:10.896] [DEBUG] debug-file - Update task entry:default@ProcessRouterMap output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\router_map\default\loader-router-map.json cache.
+[2025-12-16T17:01:10.896] [DEBUG] debug-file - Incremental task entry:default@ProcessRouterMap post-execution cost:2 ms .
+[2025-12-16T17:01:10.896] [DEBUG] debug-file - Update task entry:default@ProcessResource output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\resConfig.json cache.
+[2025-12-16T17:01:10.897] [DEBUG] debug-file - Update task entry:default@ProcessResource output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\opt-compression.json cache.
+[2025-12-16T17:01:10.897] [DEBUG] debug-file - Incremental task entry:default@ProcessResource post-execution cost:1 ms .
+[2025-12-16T17:01:10.898] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\router_map\default\temp-router-map.json cache by regenerate.
+[2025-12-16T17:01:10.898] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\loader\default\loader.json cache.
+[2025-12-16T17:01:10.899] [DEBUG] debug-file - Update task entry:default@GenerateLoaderJson output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\loader\default\widget_loader.json cache.
+[2025-12-16T17:01:10.899] [DEBUG] debug-file - Incremental task entry:default@GenerateLoaderJson post-execution cost:2 ms .
+[2025-12-16T17:01:10.899] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:D:\DEVECO_Calculator\calculator-master\calculator-master\build-profile.json5 cache by regenerate.
+[2025-12-16T17:01:10.899] [DEBUG] debug-file - Update task entry:default@ProcessLibs input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build-profile.json5 cache by regenerate.
+[2025-12-16T17:01:10.899] [DEBUG] debug-file - Update task entry:default@ProcessLibs output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\libs\default cache.
+[2025-12-16T17:01:10.900] [DEBUG] debug-file - Incremental task entry:default@ProcessLibs post-execution cost:1 ms .
+[2025-12-16T17:01:10.900] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\resources cache by regenerate.
+[2025-12-16T17:01:10.904] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\DEVECO_Calculator\calculator-master\calculator-master\AppScope\resources cache by regenerate.
+[2025-12-16T17:01:10.905] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\process_profile\default\module.json cache by regenerate.
+[2025-12-16T17:01:10.905] [DEBUG] debug-file - Update task entry:default@CompileResource input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\resConfig.json cache by regenerate.
+[2025-12-16T17:01:10.906] [DEBUG] debug-file - Update task entry:default@CompileResource output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default cache.
+[2025-12-16T17:01:10.909] [DEBUG] debug-file - Update task entry:default@CompileResource output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\generated\r\default\ResourceTable.h cache.
+[2025-12-16T17:01:10.909] [DEBUG] debug-file - Update task entry:default@CompileResource output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\generated\r\default cache.
+[2025-12-16T17:01:10.910] [DEBUG] debug-file - Incremental task entry:default@CompileResource post-execution cost:11 ms .
+[2025-12-16T17:01:10.911] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\loader\default cache by regenerate.
+[2025-12-16T17:01:10.912] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2025-12-16T17:01:10.912] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\module.json cache by regenerate.
+[2025-12-16T17:01:10.912] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2025-12-16T17:01:10.912] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\ets cache by regenerate.
+[2025-12-16T17:01:10.914] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\src\main\resources\base\profile\form_config.json cache by regenerate.
+[2025-12-16T17:01:10.914] [DEBUG] debug-file - Update task entry:default@CompileArkTS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2025-12-16T17:01:10.915] [DEBUG] debug-file - Update task entry:default@CompileArkTS output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\loader_out\default\ets cache.
+[2025-12-16T17:01:10.916] [DEBUG] debug-file - Incremental task entry:default@CompileArkTS post-execution cost:7 ms .
+[2025-12-16T17:01:10.917] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\loader\default cache by regenerate.
+[2025-12-16T17:01:10.917] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\ResourceTable.txt cache by regenerate.
+[2025-12-16T17:01:10.918] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\module.json cache by regenerate.
+[2025-12-16T17:01:10.918] [DEBUG] debug-file - Update task entry:default@BuildJS input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\resources\base\profile cache by regenerate.
+[2025-12-16T17:01:10.918] [DEBUG] debug-file - Update task entry:default@BuildJS output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\loader_out\default\js cache.
+[2025-12-16T17:01:10.919] [DEBUG] debug-file - Incremental task entry:default@BuildJS post-execution cost:3 ms .
+[2025-12-16T17:01:10.919] [DEBUG] debug-file - Update task entry:default@DoNativeStrip input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\libs\default cache by regenerate.
+[2025-12-16T17:01:10.919] [DEBUG] debug-file - Update task entry:default@DoNativeStrip output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\stripped_native_libs\default cache.
+[2025-12-16T17:01:10.919] [DEBUG] debug-file - Incremental task entry:default@DoNativeStrip post-execution cost:1 ms .
+[2025-12-16T17:01:10.919] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2025-12-16T17:01:10.919] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\libs\default cache by regenerate.
+[2025-12-16T17:01:10.919] [DEBUG] debug-file - Update task entry:default@CacheNativeLibs output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\patch\default\base_native_libs.json cache.
+[2025-12-16T17:01:10.920] [DEBUG] debug-file - Incremental task entry:default@CacheNativeLibs post-execution cost:1 ms .
+[2025-12-16T17:01:10.920] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\module.json cache by regenerate.
+[2025-12-16T17:01:10.920] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\package\default\module.json cache.
+[2025-12-16T17:01:10.920] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2025-12-16T17:01:10.921] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2025-12-16T17:01:10.921] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\module.json cache by regenerate.
+[2025-12-16T17:01:10.921] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\resources cache by regenerate.
+[2025-12-16T17:01:10.924] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\res\default\resources.index cache by regenerate.
+[2025-12-16T17:01:10.924] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\outputs\default\pack.info cache by regenerate.
+[2025-12-16T17:01:10.924] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\syscap\default\rpcid.sc cache by regenerate.
+[2025-12-16T17:01:10.924] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\intermediates\loader_out\default\ets cache by regenerate.
+[2025-12-16T17:01:10.925] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2025-12-16T17:01:10.925] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\outputs\default\entry-default-unsigned.hap cache.
+[2025-12-16T17:01:10.925] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\outputs\default\mapping\sourceMaps.map cache.
+[2025-12-16T17:01:10.926] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:6 ms .
+[2025-12-16T17:01:10.926] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:/Users/hua'wei/.ohos/config/openharmony/default_calculator-master_9kAHmryfeKTdtfdeIf7aXTv6H67JpIdeNOQnSFhPRxA=.cer cache by regenerate.
+[2025-12-16T17:01:10.926] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:/Users/hua'wei/.ohos/config/openharmony/default_calculator-master_9kAHmryfeKTdtfdeIf7aXTv6H67JpIdeNOQnSFhPRxA=.p7b cache by regenerate.
+[2025-12-16T17:01:10.927] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:/Users/hua'wei/.ohos/config/openharmony/default_calculator-master_9kAHmryfeKTdtfdeIf7aXTv6H67JpIdeNOQnSFhPRxA=.p12 cache by regenerate.
+[2025-12-16T17:01:10.927] [DEBUG] debug-file - Update task entry:default@SignHap input file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\outputs\default\entry-default-unsigned.hap cache by regenerate.
+[2025-12-16T17:01:10.927] [DEBUG] debug-file - Update task entry:default@SignHap output file:D:\DEVECO_Calculator\calculator-master\calculator-master\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2025-12-16T17:01:10.927] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:2 ms .
+[2025-12-16T17:01:10.946] [DEBUG] debug-file - Current worker pool is stopped or closed.
+[2025-12-16T17:01:10.946] [DEBUG] debug-file - Clear worker 15.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Worker 15 has been cleared.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Current idle worker size: 4.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Clear worker 14.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Worker 14 has been cleared.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Current idle worker size: 3.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Clear worker 3.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Worker 3 has been cleared.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Current idle worker size: 2.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Clear worker 4.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Worker 4 has been cleared.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Current idle worker size: 1.
+[2025-12-16T17:01:10.947] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-12-16T17:01:10.948] [DEBUG] debug-file - Clear worker 16.
+[2025-12-16T17:01:10.948] [DEBUG] debug-file - Worker 16 has been cleared.
+[2025-12-16T17:01:10.948] [DEBUG] debug-file - Current idle worker size: 0.
+[2025-12-16T17:01:10.948] [DEBUG] debug-file - Current busy worker size: 0.
+[2025-12-16T17:01:10.949] [DEBUG] debug-file - hvigor build process will be closed.
+[2025-12-16T17:01:10.950] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2025-12-16T17:01:10.954] [DEBUG] debug-file - Current worker pool is terminated.
+[2025-12-16T17:01:10.957] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-12-16T17:01:10.958] [DEBUG] debug-file - session manager: send message to worker process.
+[2025-12-16T17:01:10.957] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T17:01:10.957] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2025-12-16T17:01:10.968] [DEBUG] debug-file - worker[15] exits with exit code 1.
+[2025-12-16T17:01:10.970] [DEBUG] debug-file - worker[14] exits with exit code 1.
+[2025-12-16T17:01:10.978] [DEBUG] debug-file - worker[16] exits with exit code 1.
+[2025-12-16T17:01:11.008] [DEBUG] debug-file - worker[3] exits with exit code 1.
+[2025-12-16T17:01:11.021] [DEBUG] debug-file - worker[4] exits with exit code 1.
